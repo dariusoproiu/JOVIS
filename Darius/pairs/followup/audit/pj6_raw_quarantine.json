@@ -1,0 +1,23 @@
+{
+  "pair": "JNCR_2017139_06M00120_V02__JNCR_2017139_06C00119_V01",
+  "methane_framelets": 27,
+  "stages": {
+    "grid_origin": {
+      "rgb_alignment_unverified": 124,
+      "methane_alignment_unverified": 48
+    },
+    "grid_shifted": {
+      "rgb_alignment_unverified": 121,
+      "methane_alignment_unverified": 45
+    },
+    "grid_rgb": {
+      "rgb_alignment_unverified": 117,
+      "methane_alignment_unverified": 55
+    },
+    "grid_rgb_shifted": {
+      "rgb_alignment_unverified": 120,
+      "methane_alignment_unverified": 46
+    }
+  },
+  "verified_grid_windows": 0
+}

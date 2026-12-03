@@ -1,0 +1,58 @@
+{
+  "splits": {
+    "train": {
+      "scenes": 69,
+      "scene_types": {
+        "positive": 63,
+        "reviewed_background": 6
+      },
+      "pairs": 14,
+      "orbits": [
+        27,
+        28,
+        29,
+        30,
+        32,
+        36
+      ],
+      "instances": 65,
+      "extended_gap": 0,
+      "catalogue_ids": 28
+    },
+    "validation": {
+      "scenes": 3,
+      "scene_types": {
+        "positive": 2,
+        "reviewed_background": 1
+      },
+      "pairs": 1,
+      "orbits": [
+        31
+      ],
+      "instances": 2,
+      "extended_gap": 0,
+      "catalogue_ids": 2
+    },
+    "test": {
+      "scenes": 19,
+      "scene_types": {
+        "positive": 17,
+        "reviewed_background": 2
+      },
+      "pairs": 5,
+      "orbits": [
+        33,
+        34
+      ],
+      "instances": 17,
+      "extended_gap": 1,
+      "catalogue_ids": 7
+    }
+  },
+  "rejected": {
+    "methane_noise_or_fragmentation": 1517,
+    "inadequate_subject_coverage": 2536,
+    "near_duplicate_view": 29
+  },
+  "provisional": false
+}

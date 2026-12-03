@@ -1,0 +1,414 @@
+{
+  "outcomes": {
+    "no_registered_seed": 65,
+    "eligible_windows": 7,
+    "no_windows_passed": 2
+  },
+  "verified_grid_windows": 175,
+  "pairs": [
+    {
+      "pair": "JNCR_2016240_01M06165_V01__JNCR_2016240_01C06164_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016240_01M06167_V02__JNCR_2016240_01C06166_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016240_01M06170_V02__JNCR_2016240_01C06169_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016240_01M06172_V02__JNCR_2016240_01C06171_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016240_01M06175_V02__JNCR_2016240_01C06174_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016240_01M06177_V02__JNCR_2016240_01C06176_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016240_01M06179_V02__JNCR_2016240_01C06178_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016240_01M06181_V02__JNCR_2016240_01C06180_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016240_01M06183_V03__JNCR_2016240_01C06182_V03",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016346_03M00102_V02__JNCR_2016346_03C00101_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016346_03M00106_V02__JNCR_2016346_03C00105_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016346_03M00108_V02__JNCR_2016346_03C00107_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016346_03M00115_V03__JNCR_2016346_03C00114_V03",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2016346_03M00119_V02__JNCR_2016346_03C00118_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017139_06M00116_V01__JNCR_2017139_06C00115_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017192_07M00052_V02__JNCR_2017192_07C00051_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017192_07M00058_V02__JNCR_2017192_07C00057_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017192_07M00063_V02__JNCR_2017192_07C00062_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017244_08M00106_V02__JNCR_2017244_08C00105_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017244_08M00115_V02__JNCR_2017244_08C00114_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017297_09M00077_V02__JNCR_2017297_09C00076_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017297_09M00086_V01__JNCR_2017297_09C00085_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017297_09M00087_V01__JNCR_2017297_09C00085_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017350_10M00019_V02__JNCR_2017350_10C00018_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017350_10M00029_V01__JNCR_2017350_10C00028_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2017350_10M00035_V01__JNCR_2017350_10C00034_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2018038_11M00005_V02__JNCR_2018038_11C00006_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2018038_11M00018_V01__JNCR_2018038_11C00019_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2018091_12M00078_V01__JNCR_2018091_12C00077_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2018091_12M00083_V01__JNCR_2018091_12C00082_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2018091_12M00095_V01__JNCR_2018091_12C00094_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2018091_12M00096_V01__JNCR_2018091_12C00094_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2018091_12M00097_V01__JNCR_2018091_12C00099_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2018091_12M00098_V01__JNCR_2018091_12C00099_V02",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2021289_37M00023_V01__JNCR_2021289_37C00022_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2021333_38M00011_V01__JNCR_2021333_38C00012_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2021333_38M00019_V01__JNCR_2021333_38C00020_V01",
+      "status": "eligible_windows",
+      "screen": {
+        "methane_alignment_unverified": 98,
+        "spatial_alignment_unverified": 8,
+        "verified_scene_pair": 34,
+        "rgb_alignment_unverified": 1
+      }
+    },
+    {
+      "pair": "JNCR_2021333_38M00023_V01__JNCR_2021333_38C00024_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022012_39M00005_V01__JNCR_2022012_39C00004_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022012_39M00007_V01__JNCR_2022012_39C00006_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022012_39M00009_V01__JNCR_2022012_39C00008_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022012_39M00011_V01__JNCR_2022012_39C00012_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022012_39M00013_V01__JNCR_2022012_39C00012_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022012_39M00015_V01__JNCR_2022012_39C00016_V01",
+      "status": "eligible_windows",
+      "screen": {
+        "methane_alignment_unverified": 79,
+        "verified_scene_pair": 9
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00017_V01__JNCR_2022012_39C00018_V01",
+      "status": "eligible_windows",
+      "screen": {
+        "methane_alignment_unverified": 110,
+        "spatial_alignment_unverified": 2,
+        "verified_scene_pair": 1
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00021_V01__JNCR_2022012_39C00022_V01",
+      "status": "eligible_windows",
+      "screen": {
+        "methane_alignment_unverified": 137,
+        "spatial_alignment_unverified": 24,
+        "verified_scene_pair": 89
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00037_V01__JNCR_2022012_39C00038_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022056_40M00013_V01__JNCR_2022056_40C00012_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022099_41M00011_V01__JNCR_2022099_41C00010_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022099_41M00014_V01__JNCR_2022099_41C00015_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022099_41M00017_V01__JNCR_2022099_41C00016_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022099_41M00023_V01__JNCR_2022099_41C00024_V01",
+      "status": "eligible_windows",
+      "screen": {
+        "methane_alignment_unverified": 96,
+        "spatial_alignment_unverified": 19,
+        "verified_scene_pair": 29,
+        "insufficient_artifact_free_overlap": 1
+      }
+    },
+    {
+      "pair": "JNCR_2022099_41M00039_V01__JNCR_2022099_41C00040_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022099_41M00047_V01__JNCR_2022099_41C00046_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022143_42M00012_V01__JNCR_2022143_42C00011_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022143_42M00015_V01__JNCR_2022143_42C00014_V01",
+      "status": "no_windows_passed",
+      "screen": {
+        "methane_alignment_unverified": 44
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00018_V01__JNCR_2022143_42C00019_V01",
+      "status": "eligible_windows",
+      "screen": {
+        "methane_alignment_unverified": 76,
+        "verified_scene_pair": 8,
+        "spatial_alignment_unverified": 4
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00020_V01__JNCR_2022143_42C00021_V01",
+      "status": "no_windows_passed",
+      "screen": {
+        "methane_alignment_unverified": 44
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00022_V01__JNCR_2022143_42C00023_V01",
+      "status": "eligible_windows",
+      "screen": {
+        "methane_alignment_unverified": 71,
+        "spatial_alignment_unverified": 3,
+        "insufficient_artifact_free_overlap": 1,
+        "verified_scene_pair": 5
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00025_V01__JNCR_2022143_42C00026_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022186_43M00030_V01__JNCR_2022186_43C00029_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022186_43M00032_V01__JNCR_2022186_43C00031_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022186_43M00037_V01__JNCR_2022186_43C00038_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022186_43M00040_V01__JNCR_2022186_43C00041_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022229_44M00040_V01__JNCR_2022229_44C00039_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022229_44M00044_V01__JNCR_2022229_44C00045_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022229_44M00049_V01__JNCR_2022229_44C00050_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022272_45M00055_V01__JNCR_2022272_45C00054_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022310_46M00081_V01__JNCR_2022310_46C00080_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022310_46M00084_V01__JNCR_2022310_46C00083_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022310_46M00088_V01__JNCR_2022310_46C00089_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022310_46M00094_V01__JNCR_2022310_46C00095_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022310_46M00096_V01__JNCR_2022310_46C00097_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    },
+    {
+      "pair": "JNCR_2022310_46M00117_V01__JNCR_2022310_46C00116_V01",
+      "status": "no_registered_seed",
+      "screen": {}
+    }
+  ]
+}

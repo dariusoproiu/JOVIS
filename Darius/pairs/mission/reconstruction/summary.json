@@ -1,0 +1,26 @@
+{
+  "new_measured_pairs": 69,
+  "paired_windows": 148,
+  "close_pairs": 22,
+  "sensitivity_pairs": 47,
+  "reconstruction_windows": 754,
+  "new_training_windows": 29,
+  "new_training_pairs": 15,
+  "perijoves": [
+    25,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36
+  ],
+  "screen_dispositions": {
+    "retained_representative_views": 96,
+    "visual_exclusion": 15,
+    "overlapping_view": 2
+  }
+}

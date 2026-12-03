@@ -1,0 +1,14 @@
+{
+  "pairs_attempted": 226,
+  "counts": {
+    "insufficient_alignment_evidence": 2410,
+    "spatial_shift_disagrees": 272,
+    "verified_scene_pair": 111,
+    "insufficient_joint_coverage": 338,
+    "correction_failed_holdout": 14,
+    "holdout_shift_disagrees": 15,
+    "insufficient_clean_overlap": 3
+  },
+  "errors": {},
+  "seconds": 81
+}

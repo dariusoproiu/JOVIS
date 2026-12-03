@@ -1,0 +1,16 @@
+{
+  "source_counts": {
+    "no_reconstructed_pointing": 139,
+    "unsupported_frame_format": 7,
+    "traced": 1326,
+    "no_sampled_planet_coverage": 1
+  },
+  "pairs": {
+    "unavailable_footprint": 147,
+    "overlapping": 587,
+    "no_sampled_footprint_overlap": 528
+  },
+  "time_candidates": 1262,
+  "seconds": 57,
+  "priority": false
+}

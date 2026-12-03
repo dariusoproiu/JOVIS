@@ -1,0 +1,5 @@
+product_id,endpoint,requested_range,http_status,verified_bytes
+JNCR_2019307_23C00010_V01,canonical archive,0-524287,503,0
+JNCR_2019307_23C00010_V01,canonical archive with range query,0-524287,503,0
+JNCR_2019307_23C00010_V01,official PDS Imaging redirect,0-524287,503,0
+JNCR_2019307_23C00010_V01,dataset-name archive path,0-524287,503,0

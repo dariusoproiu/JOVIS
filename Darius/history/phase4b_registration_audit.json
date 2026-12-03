@@ -1,0 +1,13 @@
+{
+  "schema": "jovis-phase4b-registration-audit/1",
+  "complete_phase4a_required_for_final_decisions": true,
+  "products_audited": 169,
+  "counts": {
+    "visual_review": 52,
+    "candidate_accept": 117
+  },
+  "search_radius_pixels": 6,
+  "maximum_samples_per_shift": 50000,
+  "output_csv": "/mnt/d/Work/Development/ROSPIN/JOVIS/phase4b_registration_audit.csv",
+  "inspection_dir": "/mnt/d/Work/Development/ROSPIN/JOVIS/data/phase4b/inspection"
+}

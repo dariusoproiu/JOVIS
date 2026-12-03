@@ -1,0 +1,9 @@
+{
+  "pairs_attempted": 259,
+  "counts": {
+    "insufficient_alignment_evidence": 246,
+    "insufficient_joint_coverage": 396
+  },
+  "errors": {},
+  "seconds": 11
+}

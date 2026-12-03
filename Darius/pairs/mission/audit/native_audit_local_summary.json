@@ -1,0 +1,20 @@
+{
+  "candidates": 587,
+  "available": 542,
+  "windows": {
+    "insufficient_alignment_evidence": 43051,
+    "insufficient_joint_coverage": 19577,
+    "spatial_shift_disagrees": 2071,
+    "excessive_noise_or_fragmentation": 624,
+    "holdout_shift_disagrees": 72,
+    "correction_failed_holdout": 83,
+    "verified_scene_pair": 268,
+    "insufficient_clean_overlap": 30
+  },
+  "pairs": {
+    "no_windows_passed": 465,
+    "usable_measured_windows": 77,
+    "already_released": 45
+  },
+  "seconds": 785
+}

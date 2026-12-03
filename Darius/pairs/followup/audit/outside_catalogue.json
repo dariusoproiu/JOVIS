@@ -1,0 +1,772 @@
+{
+  "total_pairs": 74,
+  "processed": 74,
+  "outcomes": {
+    "no_windows_passed": 65,
+    "eligible_windows": 9
+  },
+  "verified_grid_windows": 35,
+  "seconds": 1,
+  "pairs": [
+    {
+      "pair": "JNCR_2016240_01M06165_V01__JNCR_2016240_01C06164_V02",
+      "orbit": 1,
+      "status": "no_windows_passed",
+      "framelets": 21,
+      "screen": {
+        "rgb_alignment_unverified": 194,
+        "methane_alignment_unverified": 42
+      }
+    },
+    {
+      "pair": "JNCR_2016240_01M06167_V02__JNCR_2016240_01C06166_V02",
+      "orbit": 1,
+      "status": "no_windows_passed",
+      "framelets": 25,
+      "screen": {
+        "rgb_alignment_unverified": 196,
+        "methane_alignment_unverified": 31
+      }
+    },
+    {
+      "pair": "JNCR_2016240_01M06170_V02__JNCR_2016240_01C06169_V02",
+      "orbit": 1,
+      "status": "no_windows_passed",
+      "framelets": 32,
+      "screen": {
+        "rgb_alignment_unverified": 307
+      }
+    },
+    {
+      "pair": "JNCR_2016240_01M06172_V02__JNCR_2016240_01C06171_V02",
+      "orbit": 1,
+      "status": "no_windows_passed",
+      "framelets": 32,
+      "screen": {
+        "rgb_alignment_unverified": 322,
+        "methane_alignment_unverified": 1
+      }
+    },
+    {
+      "pair": "JNCR_2016240_01M06175_V02__JNCR_2016240_01C06174_V02",
+      "orbit": 1,
+      "status": "no_windows_passed",
+      "framelets": 30,
+      "screen": {
+        "rgb_alignment_unverified": 307
+      }
+    },
+    {
+      "pair": "JNCR_2016240_01M06177_V02__JNCR_2016240_01C06176_V02",
+      "orbit": 1,
+      "status": "no_windows_passed",
+      "framelets": 28,
+      "screen": {
+        "rgb_alignment_unverified": 277,
+        "methane_alignment_unverified": 7
+      }
+    },
+    {
+      "pair": "JNCR_2016240_01M06179_V02__JNCR_2016240_01C06178_V02",
+      "orbit": 1,
+      "status": "no_windows_passed",
+      "framelets": 26,
+      "screen": {
+        "rgb_alignment_unverified": 256
+      }
+    },
+    {
+      "pair": "JNCR_2016240_01M06181_V02__JNCR_2016240_01C06180_V02",
+      "orbit": 1,
+      "status": "no_windows_passed",
+      "framelets": 20,
+      "screen": {
+        "rgb_alignment_unverified": 352,
+        "methane_alignment_unverified": 62
+      }
+    },
+    {
+      "pair": "JNCR_2016240_01M06183_V03__JNCR_2016240_01C06182_V03",
+      "orbit": 1,
+      "status": "no_windows_passed",
+      "framelets": 18,
+      "screen": {
+        "rgb_alignment_unverified": 209,
+        "methane_alignment_unverified": 78
+      }
+    },
+    {
+      "pair": "JNCR_2016346_03M00102_V02__JNCR_2016346_03C00101_V02",
+      "orbit": 3,
+      "status": "no_windows_passed",
+      "framelets": 17,
+      "screen": {
+        "rgb_alignment_unverified": 17,
+        "methane_alignment_unverified": 54
+      }
+    },
+    {
+      "pair": "JNCR_2016346_03M00106_V02__JNCR_2016346_03C00105_V02",
+      "orbit": 3,
+      "status": "no_windows_passed",
+      "framelets": 21,
+      "screen": {
+        "rgb_alignment_unverified": 46,
+        "methane_alignment_unverified": 46
+      }
+    },
+    {
+      "pair": "JNCR_2016346_03M00108_V02__JNCR_2016346_03C00107_V02",
+      "orbit": 3,
+      "status": "no_windows_passed",
+      "framelets": 27,
+      "screen": {
+        "rgb_alignment_unverified": 49,
+        "methane_alignment_unverified": 64
+      }
+    },
+    {
+      "pair": "JNCR_2016346_03M00115_V03__JNCR_2016346_03C00114_V03",
+      "orbit": 3,
+      "status": "no_windows_passed",
+      "framelets": 30,
+      "screen": {
+        "rgb_alignment_unverified": 50,
+        "methane_alignment_unverified": 39
+      }
+    },
+    {
+      "pair": "JNCR_2016346_03M00119_V02__JNCR_2016346_03C00118_V02",
+      "orbit": 3,
+      "status": "no_windows_passed",
+      "framelets": 20,
+      "screen": {
+        "methane_alignment_unverified": 59,
+        "rgb_alignment_unverified": 56
+      }
+    },
+    {
+      "pair": "JNCR_2017139_06M00116_V01__JNCR_2017139_06C00115_V02",
+      "orbit": 6,
+      "status": "no_windows_passed",
+      "framelets": 35,
+      "screen": {
+        "rgb_alignment_unverified": 339,
+        "methane_alignment_unverified": 23
+      }
+    },
+    {
+      "pair": "JNCR_2017192_07M00052_V02__JNCR_2017192_07C00051_V02",
+      "orbit": 7,
+      "status": "no_windows_passed",
+      "framelets": 17,
+      "screen": {
+        "rgb_alignment_unverified": 36,
+        "methane_alignment_unverified": 99
+      }
+    },
+    {
+      "pair": "JNCR_2017192_07M00058_V02__JNCR_2017192_07C00057_V02",
+      "orbit": 7,
+      "status": "no_windows_passed",
+      "framelets": 33,
+      "screen": {
+        "rgb_alignment_unverified": 361,
+        "methane_alignment_unverified": 15
+      }
+    },
+    {
+      "pair": "JNCR_2017192_07M00063_V02__JNCR_2017192_07C00062_V02",
+      "orbit": 7,
+      "status": "no_windows_passed",
+      "framelets": 24,
+      "screen": {
+        "rgb_alignment_unverified": 58,
+        "methane_alignment_unverified": 60
+      }
+    },
+    {
+      "pair": "JNCR_2017244_08M00106_V02__JNCR_2017244_08C00105_V02",
+      "orbit": 8,
+      "status": "no_windows_passed",
+      "framelets": 17,
+      "screen": {
+        "rgb_alignment_unverified": 25,
+        "methane_alignment_unverified": 82
+      }
+    },
+    {
+      "pair": "JNCR_2017244_08M00115_V02__JNCR_2017244_08C00114_V02",
+      "orbit": 8,
+      "status": "no_windows_passed",
+      "framelets": 37,
+      "screen": {
+        "rgb_alignment_unverified": 46,
+        "methane_alignment_unverified": 12
+      }
+    },
+    {
+      "pair": "JNCR_2017297_09M00077_V02__JNCR_2017297_09C00076_V01",
+      "orbit": 9,
+      "status": "no_windows_passed",
+      "framelets": 17,
+      "screen": {
+        "methane_alignment_unverified": 54,
+        "rgb_alignment_unverified": 50
+      }
+    },
+    {
+      "pair": "JNCR_2017297_09M00086_V01__JNCR_2017297_09C00085_V02",
+      "orbit": 9,
+      "status": "no_windows_passed",
+      "framelets": 33,
+      "screen": {
+        "rgb_alignment_unverified": 366,
+        "methane_alignment_unverified": 19
+      }
+    },
+    {
+      "pair": "JNCR_2017297_09M00087_V01__JNCR_2017297_09C00085_V02",
+      "orbit": 9,
+      "status": "no_windows_passed",
+      "framelets": 32,
+      "screen": {
+        "rgb_alignment_unverified": 95,
+        "methane_alignment_unverified": 5
+      }
+    },
+    {
+      "pair": "JNCR_2017350_10M00019_V02__JNCR_2017350_10C00018_V02",
+      "orbit": 10,
+      "status": "no_windows_passed",
+      "framelets": 17,
+      "screen": {
+        "rgb_alignment_unverified": 34,
+        "methane_alignment_unverified": 70
+      }
+    },
+    {
+      "pair": "JNCR_2017350_10M00029_V01__JNCR_2017350_10C00028_V01",
+      "orbit": 10,
+      "status": "no_windows_passed",
+      "framelets": 40,
+      "screen": {
+        "rgb_alignment_unverified": 240,
+        "methane_alignment_unverified": 6
+      }
+    },
+    {
+      "pair": "JNCR_2017350_10M00035_V01__JNCR_2017350_10C00034_V01",
+      "orbit": 10,
+      "status": "no_windows_passed",
+      "framelets": 28,
+      "screen": {
+        "rgb_alignment_unverified": 3
+      }
+    },
+    {
+      "pair": "JNCR_2018038_11M00005_V02__JNCR_2018038_11C00006_V02",
+      "orbit": 11,
+      "status": "no_windows_passed",
+      "framelets": 17,
+      "screen": {
+        "rgb_alignment_unverified": 67,
+        "methane_alignment_unverified": 61
+      }
+    },
+    {
+      "pair": "JNCR_2018038_11M00018_V01__JNCR_2018038_11C00019_V01",
+      "orbit": 11,
+      "status": "no_windows_passed",
+      "framelets": 41,
+      "screen": {
+        "rgb_alignment_unverified": 602,
+        "methane_alignment_unverified": 41
+      }
+    },
+    {
+      "pair": "JNCR_2018091_12M00078_V01__JNCR_2018091_12C00077_V01",
+      "orbit": 12,
+      "status": "no_windows_passed",
+      "framelets": 18,
+      "screen": {
+        "rgb_alignment_unverified": 54,
+        "methane_alignment_unverified": 69
+      }
+    },
+    {
+      "pair": "JNCR_2018091_12M00083_V01__JNCR_2018091_12C00082_V02",
+      "orbit": 12,
+      "status": "no_windows_passed",
+      "framelets": 28,
+      "screen": {
+        "rgb_alignment_unverified": 352,
+        "methane_alignment_unverified": 100
+      }
+    },
+    {
+      "pair": "JNCR_2018091_12M00095_V01__JNCR_2018091_12C00094_V02",
+      "orbit": 12,
+      "status": "no_windows_passed",
+      "framelets": 22,
+      "screen": {
+        "rgb_alignment_unverified": 253,
+        "methane_alignment_unverified": 140
+      }
+    },
+    {
+      "pair": "JNCR_2018091_12M00096_V01__JNCR_2018091_12C00094_V02",
+      "orbit": 12,
+      "status": "no_windows_passed",
+      "framelets": 22,
+      "screen": {
+        "rgb_alignment_unverified": 242,
+        "methane_alignment_unverified": 152
+      }
+    },
+    {
+      "pair": "JNCR_2018091_12M00097_V01__JNCR_2018091_12C00099_V02",
+      "orbit": 12,
+      "status": "no_windows_passed",
+      "framelets": 21,
+      "screen": {
+        "rgb_alignment_unverified": 358,
+        "methane_alignment_unverified": 168
+      }
+    },
+    {
+      "pair": "JNCR_2018091_12M00098_V01__JNCR_2018091_12C00099_V02",
+      "orbit": 12,
+      "status": "no_windows_passed",
+      "framelets": 21,
+      "screen": {
+        "rgb_alignment_unverified": 380,
+        "methane_alignment_unverified": 180
+      }
+    },
+    {
+      "pair": "JNCR_2021289_37M00023_V01__JNCR_2021289_37C00022_V01",
+      "orbit": 37,
+      "status": "no_windows_passed",
+      "framelets": 23,
+      "screen": {
+        "rgb_alignment_unverified": 133,
+        "methane_alignment_unverified": 296,
+        "spatial_alignment_unverified": 3
+      }
+    },
+    {
+      "pair": "JNCR_2021333_38M00011_V01__JNCR_2021333_38C00012_V01",
+      "orbit": 38,
+      "status": "no_windows_passed",
+      "framelets": 23,
+      "screen": {
+        "rgb_alignment_unverified": 140,
+        "methane_alignment_unverified": 274
+      }
+    },
+    {
+      "pair": "JNCR_2021333_38M00019_V01__JNCR_2021333_38C00020_V01",
+      "orbit": 38,
+      "status": "eligible_windows",
+      "framelets": 31,
+      "screen": {
+        "rgb_alignment_unverified": 407,
+        "methane_alignment_unverified": 112,
+        "spatial_alignment_unverified": 4,
+        "verified_scene_pair": 4
+      }
+    },
+    {
+      "pair": "JNCR_2021333_38M00023_V01__JNCR_2021333_38C00024_V01",
+      "orbit": 38,
+      "status": "no_windows_passed",
+      "framelets": 31,
+      "screen": {
+        "rgb_alignment_unverified": 155,
+        "methane_alignment_unverified": 34
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00005_V01__JNCR_2022012_39C00004_V01",
+      "orbit": 39,
+      "status": "no_windows_passed",
+      "framelets": 17,
+      "screen": {
+        "rgb_alignment_unverified": 143,
+        "methane_alignment_unverified": 64
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00007_V01__JNCR_2022012_39C00006_V01",
+      "orbit": 39,
+      "status": "no_windows_passed",
+      "framelets": 19,
+      "screen": {
+        "rgb_alignment_unverified": 176,
+        "methane_alignment_unverified": 105
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00009_V01__JNCR_2022012_39C00008_V01",
+      "orbit": 39,
+      "status": "no_windows_passed",
+      "framelets": 20,
+      "screen": {
+        "rgb_alignment_unverified": 187,
+        "methane_alignment_unverified": 151
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00011_V01__JNCR_2022012_39C00012_V01",
+      "orbit": 39,
+      "status": "no_windows_passed",
+      "framelets": 22,
+      "screen": {
+        "rgb_alignment_unverified": 121,
+        "methane_alignment_unverified": 304
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00013_V01__JNCR_2022012_39C00012_V01",
+      "orbit": 39,
+      "status": "no_windows_passed",
+      "framelets": 23,
+      "screen": {
+        "rgb_alignment_unverified": 128,
+        "methane_alignment_unverified": 324
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00015_V01__JNCR_2022012_39C00016_V01",
+      "orbit": 39,
+      "status": "eligible_windows",
+      "framelets": 25,
+      "screen": {
+        "methane_alignment_unverified": 270,
+        "rgb_alignment_unverified": 217,
+        "verified_scene_pair": 2
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00017_V01__JNCR_2022012_39C00018_V01",
+      "orbit": 39,
+      "status": "eligible_windows",
+      "framelets": 27,
+      "screen": {
+        "rgb_alignment_unverified": 285,
+        "methane_alignment_unverified": 252,
+        "verified_scene_pair": 3,
+        "spatial_alignment_unverified": 2
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00021_V01__JNCR_2022012_39C00022_V01",
+      "orbit": 39,
+      "status": "eligible_windows",
+      "framelets": 34,
+      "screen": {
+        "rgb_alignment_unverified": 370,
+        "methane_alignment_unverified": 154,
+        "verified_scene_pair": 14,
+        "spatial_alignment_unverified": 4
+      }
+    },
+    {
+      "pair": "JNCR_2022012_39M00037_V01__JNCR_2022012_39C00038_V01",
+      "orbit": 39,
+      "status": "no_windows_passed",
+      "framelets": 27,
+      "screen": {
+        "rgb_alignment_unverified": 211,
+        "methane_alignment_unverified": 59
+      }
+    },
+    {
+      "pair": "JNCR_2022056_40M00013_V01__JNCR_2022056_40C00012_V01",
+      "orbit": 40,
+      "status": "no_windows_passed",
+      "framelets": 23,
+      "screen": {
+        "methane_alignment_unverified": 313,
+        "rgb_alignment_unverified": 121
+      }
+    },
+    {
+      "pair": "JNCR_2022099_41M00011_V01__JNCR_2022099_41C00010_V01",
+      "orbit": 41,
+      "status": "no_windows_passed",
+      "framelets": 18,
+      "screen": {
+        "rgb_alignment_unverified": 178,
+        "methane_alignment_unverified": 116
+      }
+    },
+    {
+      "pair": "JNCR_2022099_41M00014_V01__JNCR_2022099_41C00015_V01",
+      "orbit": 41,
+      "status": "no_windows_passed",
+      "framelets": 21,
+      "screen": {
+        "rgb_alignment_unverified": 141,
+        "methane_alignment_unverified": 193
+      }
+    },
+    {
+      "pair": "JNCR_2022099_41M00017_V01__JNCR_2022099_41C00016_V01",
+      "orbit": 41,
+      "status": "no_windows_passed",
+      "framelets": 23,
+      "screen": {
+        "rgb_alignment_unverified": 126,
+        "methane_alignment_unverified": 329,
+        "spatial_alignment_unverified": 2
+      }
+    },
+    {
+      "pair": "JNCR_2022099_41M00023_V01__JNCR_2022099_41C00024_V01",
+      "orbit": 41,
+      "status": "eligible_windows",
+      "framelets": 33,
+      "screen": {
+        "rgb_alignment_unverified": 451,
+        "methane_alignment_unverified": 101,
+        "spatial_alignment_unverified": 5,
+        "verified_scene_pair": 5
+      }
+    },
+    {
+      "pair": "JNCR_2022099_41M00039_V01__JNCR_2022099_41C00040_V01",
+      "orbit": 41,
+      "status": "no_windows_passed",
+      "framelets": 25,
+      "screen": {
+        "rgb_alignment_unverified": 150,
+        "methane_alignment_unverified": 62
+      }
+    },
+    {
+      "pair": "JNCR_2022099_41M00047_V01__JNCR_2022099_41C00046_V01",
+      "orbit": 41,
+      "status": "no_windows_passed",
+      "framelets": 16,
+      "screen": {
+        "rgb_alignment_unverified": 170,
+        "methane_alignment_unverified": 106
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00012_V01__JNCR_2022143_42C00011_V01",
+      "orbit": 42,
+      "status": "no_windows_passed",
+      "framelets": 21,
+      "screen": {
+        "rgb_alignment_unverified": 205,
+        "methane_alignment_unverified": 189
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00015_V01__JNCR_2022143_42C00014_V01",
+      "orbit": 42,
+      "status": "eligible_windows",
+      "framelets": 23,
+      "screen": {
+        "rgb_alignment_unverified": 136,
+        "methane_alignment_unverified": 310,
+        "spatial_alignment_unverified": 2,
+        "verified_scene_pair": 1
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00018_V01__JNCR_2022143_42C00019_V01",
+      "orbit": 42,
+      "status": "eligible_windows",
+      "framelets": 27,
+      "screen": {
+        "rgb_alignment_unverified": 462,
+        "methane_alignment_unverified": 190,
+        "spatial_alignment_unverified": 5,
+        "insufficient_artifact_free_overlap": 2,
+        "verified_scene_pair": 3
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00020_V01__JNCR_2022143_42C00021_V01",
+      "orbit": 42,
+      "status": "eligible_windows",
+      "framelets": 28,
+      "screen": {
+        "rgb_alignment_unverified": 678,
+        "methane_alignment_unverified": 141,
+        "verified_scene_pair": 1
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00022_V01__JNCR_2022143_42C00023_V01",
+      "orbit": 42,
+      "status": "eligible_windows",
+      "framelets": 30,
+      "screen": {
+        "rgb_alignment_unverified": 318,
+        "methane_alignment_unverified": 123,
+        "spatial_alignment_unverified": 2,
+        "insufficient_artifact_free_overlap": 3,
+        "verified_scene_pair": 2
+      }
+    },
+    {
+      "pair": "JNCR_2022143_42M00025_V01__JNCR_2022143_42C00026_V01",
+      "orbit": 42,
+      "status": "no_windows_passed",
+      "framelets": 32,
+      "screen": {
+        "rgb_alignment_unverified": 464,
+        "methane_alignment_unverified": 85,
+        "spatial_alignment_unverified": 1
+      }
+    },
+    {
+      "pair": "JNCR_2022186_43M00030_V01__JNCR_2022186_43C00029_V01",
+      "orbit": 43,
+      "status": "no_windows_passed",
+      "framelets": 22,
+      "screen": {
+        "rgb_alignment_unverified": 127,
+        "methane_alignment_unverified": 177
+      }
+    },
+    {
+      "pair": "JNCR_2022186_43M00032_V01__JNCR_2022186_43C00031_V01",
+      "orbit": 43,
+      "status": "no_windows_passed",
+      "framelets": 24,
+      "screen": {
+        "rgb_alignment_unverified": 138,
+        "methane_alignment_unverified": 300
+      }
+    },
+    {
+      "pair": "JNCR_2022186_43M00037_V01__JNCR_2022186_43C00038_V01",
+      "orbit": 43,
+      "status": "no_windows_passed",
+      "framelets": 30,
+      "screen": {
+        "rgb_alignment_unverified": 666,
+        "methane_alignment_unverified": 120,
+        "spatial_alignment_unverified": 2
+      }
+    },
+    {
+      "pair": "JNCR_2022186_43M00040_V01__JNCR_2022186_43C00041_V01",
+      "orbit": 43,
+      "status": "no_windows_passed",
+      "framelets": 32,
+      "screen": {
+        "rgb_alignment_unverified": 462,
+        "methane_alignment_unverified": 62
+      }
+    },
+    {
+      "pair": "JNCR_2022229_44M00040_V01__JNCR_2022229_44C00039_V01",
+      "orbit": 44,
+      "status": "no_windows_passed",
+      "framelets": 24,
+      "screen": {
+        "rgb_alignment_unverified": 184,
+        "methane_alignment_unverified": 286
+      }
+    },
+    {
+      "pair": "JNCR_2022229_44M00044_V01__JNCR_2022229_44C00045_V01",
+      "orbit": 44,
+      "status": "no_windows_passed",
+      "framelets": 28,
+      "screen": {
+        "rgb_alignment_unverified": 733,
+        "methane_alignment_unverified": 129
+      }
+    },
+    {
+      "pair": "JNCR_2022229_44M00049_V01__JNCR_2022229_44C00050_V01",
+      "orbit": 44,
+      "status": "no_windows_passed",
+      "framelets": 34,
+      "screen": {
+        "rgb_alignment_unverified": 422,
+        "methane_alignment_unverified": 57
+      }
+    },
+    {
+      "pair": "JNCR_2022272_45M00055_V01__JNCR_2022272_45C00054_V01",
+      "orbit": 45,
+      "status": "no_windows_passed",
+      "framelets": 25,
+      "screen": {
+        "methane_alignment_unverified": 308,
+        "rgb_alignment_unverified": 144,
+        "spatial_alignment_unverified": 1
+      }
+    },
+    {
+      "pair": "JNCR_2022310_46M00081_V01__JNCR_2022310_46C00080_V01",
+      "orbit": 46,
+      "status": "no_windows_passed",
+      "framelets": 16,
+      "screen": {
+        "rgb_alignment_unverified": 152,
+        "methane_alignment_unverified": 117
+      }
+    },
+    {
+      "pair": "JNCR_2022310_46M00084_V01__JNCR_2022310_46C00083_V01",
+      "orbit": 46,
+      "status": "no_windows_passed",
+      "framelets": 19,
+      "screen": {
+        "rgb_alignment_unverified": 197,
+        "methane_alignment_unverified": 158
+      }
+    },
+    {
+      "pair": "JNCR_2022310_46M00088_V01__JNCR_2022310_46C00089_V01",
+      "orbit": 46,
+      "status": "no_windows_passed",
+      "framelets": 25,
+      "screen": {
+        "methane_alignment_unverified": 285,
+        "rgb_alignment_unverified": 209,
+        "spatial_alignment_unverified": 1
+      }
+    },
+    {
+      "pair": "JNCR_2022310_46M00094_V01__JNCR_2022310_46C00095_V01",
+      "orbit": 46,
+      "status": "no_windows_passed",
+      "framelets": 32,
+      "screen": {
+        "rgb_alignment_unverified": 436,
+        "methane_alignment_unverified": 77
+      }
+    },
+    {
+      "pair": "JNCR_2022310_46M00096_V01__JNCR_2022310_46C00097_V01",
+      "orbit": 46,
+      "status": "no_windows_passed",
+      "framelets": 34,
+      "screen": {
+        "rgb_alignment_unverified": 397,
+        "methane_alignment_unverified": 67
+      }
+    },
+    {
+      "pair": "JNCR_2022310_46M00117_V01__JNCR_2022310_46C00116_V01",
+      "orbit": 46,
+      "status": "no_windows_passed",
+      "framelets": 17,
+      "screen": {
+        "rgb_alignment_unverified": 127,
+        "methane_alignment_unverified": 47
+      }
+    }
+  ]
+}

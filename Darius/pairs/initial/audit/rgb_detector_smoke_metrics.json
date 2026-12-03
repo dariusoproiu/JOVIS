@@ -1,0 +1,73 @@
+{
+  "mode": "rgb",
+  "smoke": true,
+  "threshold": 0.5,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 8.820980072021484,
+      "validation": {
+        "scenes": 8,
+        "labelled_objects": 13,
+        "tp": 0,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 0.0
+      }
+    }
+  ],
+  "validation": {
+    "scenes": 8,
+    "labelled_objects": 13,
+    "tp": 0,
+    "fp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "ap50": 0.0,
+    "false_positives_per_scene": 0.0
+  },
+  "test": {
+    "scenes": 8,
+    "labelled_objects": 11,
+    "tp": 0,
+    "fp": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "ap50": 0.0,
+    "false_positives_per_scene": 0.0
+  },
+  "by_flyby": {
+    "24": {
+      "scenes": 2,
+      "labelled_objects": 2,
+      "tp": 0,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "false_positives_per_scene": 0.0
+    },
+    "33": {
+      "scenes": 3,
+      "labelled_objects": 3,
+      "tp": 0,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "false_positives_per_scene": 0.0
+    },
+    "34": {
+      "scenes": 3,
+      "labelled_objects": 6,
+      "tp": 0,
+      "fp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "false_positives_per_scene": 0.0
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "total_candidates": 8762,
+  "verified_labels_in_cache": 3525,
+  "verified_raw_products_in_screen": 438,
+  "by_subset": {
+    "close": {
+      "verified_raw_or_pointing_pending": 6248,
+      "no_sampled_footprint_overlap": 543,
+      "pixel_audit_pending": 8,
+      "no_windows_passed": 164,
+      "already_released": 50,
+      "released": 22
+    },
+    "wider_gap_sensitivity": {
+      "verified_raw_or_pointing_pending": 1047,
+      "no_sampled_footprint_overlap": 30,
+      "pixel_audit_pending": 293,
+      "no_windows_passed": 301,
+      "released": 47,
+      "excluded_after_visual_review": 7,
+      "already_released": 2
+    }
+  },
+  "raw_downloads": {
+    "complete_files": 0,
+    "incomplete_files": 14
+  },
+  "notes": [
+    "Time candidates cover the 36 indexed PDS volumes and include all same-orbit C/M combinations within 600 seconds.",
+    "The footprint stage samples grounded framelet rays. A zero sampled intersection is a geometric screen result.",
+    "For pairs remaining pending, this audit has no basis to accept or reject the source images.",
+    "Official PDS and NAIF transfers repeatedly stalled or returned HTTP errors. Partial image and kernel transfers were held back."
+  ]
+}

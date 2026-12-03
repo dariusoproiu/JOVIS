@@ -1,0 +1,72 @@
+{
+  "checkpoint_epoch": 6,
+  "test_examples": 348,
+  "test_orbits": [
+    14,
+    24,
+    33,
+    34
+  ],
+  "overall": {
+    "mae_rdr": 148.02042265948978,
+    "rmse_rdr": 223.6128250351715,
+    "constant_mean_mae_rdr": 375.50321185186095,
+    "mae_improvement_fraction": 0.6058078386879816,
+    "valid_pixels": 22433709.0,
+    "vortex_roi_mae_rdr": 209.6378377574078,
+    "vortex_roi_rmse_rdr": 298.4733621027097,
+    "vortex_roi_constant_mean_mae_rdr": 377.1290359608624,
+    "vortex_roi_mae_improvement_fraction": 0.44412172554339324,
+    "vortex_roi_pixels": 597063.0
+  },
+  "by_orbit": {
+    "14": {
+      "mae_rdr": 97.6963516495062,
+      "rmse_rdr": 131.34276885178627,
+      "constant_mean_mae_rdr": 415.358040904952,
+      "mae_improvement_fraction": 0.7647900316636402,
+      "valid_pixels": 685296.0,
+      "vortex_roi_mae_rdr": 158.70097242171985,
+      "vortex_roi_rmse_rdr": 176.65411160130395,
+      "vortex_roi_constant_mean_mae_rdr": 408.7696067650537,
+      "vortex_roi_mae_improvement_fraction": 0.6117593632323659,
+      "vortex_roi_pixels": 34244.0
+    },
+    "24": {
+      "mae_rdr": 210.16357013088614,
+      "rmse_rdr": 293.3007790157534,
+      "constant_mean_mae_rdr": 391.52123982989974,
+      "mae_improvement_fraction": 0.4632128509242722,
+      "valid_pixels": 6342612.0,
+      "vortex_roi_mae_rdr": 293.23002352941097,
+      "vortex_roi_rmse_rdr": 367.1943844062751,
+      "vortex_roi_constant_mean_mae_rdr": 437.1110511639053,
+      "vortex_roi_mae_improvement_fraction": 0.32916355523700247,
+      "vortex_roi_pixels": 143120.0
+    },
+    "33": {
+      "mae_rdr": 134.05340601468527,
+      "rmse_rdr": 198.993459131669,
+      "constant_mean_mae_rdr": 350.36720482688594,
+      "mae_improvement_fraction": 0.61739168458726,
+      "valid_pixels": 7554643.0,
+      "vortex_roi_mae_rdr": 178.48594962413827,
+      "vortex_roi_rmse_rdr": 251.68895471492914,
+      "vortex_roi_constant_mean_mae_rdr": 324.8082120168,
+      "vortex_roi_mae_improvement_fraction": 0.4504881865027892,
+      "vortex_roi_pixels": 225459.0
+    },
+    "34": {
+      "mae_rdr": 115.64976297127124,
+      "rmse_rdr": 183.7707223566019,
+      "constant_mean_mae_rdr": 383.2708644858504,
+      "mae_improvement_fraction": 0.6982557932588669,
+      "valid_pixels": 7851158.0,
+      "vortex_roi_mae_rdr": 193.1841821535415,
+      "vortex_roi_rmse_rdr": 308.9662633313655,
+      "vortex_roi_constant_mean_mae_rdr": 388.0849406309929,
+      "vortex_roi_mae_improvement_fraction": 0.5022115987303177,
+      "vortex_roi_pixels": 194240.0
+    }
+  }
+}

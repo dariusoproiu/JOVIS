@@ -1,0 +1,20 @@
+{
+  "tallies": {
+    "test/positive": 2431,
+    "positive_without_full_screened_outline": 3998,
+    "insufficient_votes_or_blur": 26237,
+    "no_defensible_scene_label": 16100,
+    "train/positive": 10341,
+    "test/consensus_background": 795,
+    "insufficient_supervised_area": 2480,
+    "train/consensus_background": 3443,
+    "background_catalogue_conflict": 83,
+    "validation/positive": 1883,
+    "validation/consensus_background": 531
+  },
+  "source_subjects": 68322,
+  "catalogue_linked_subjects": 23713,
+  "agreeing_flybys": 23713,
+  "released": 19424,
+  "instances": 29077
+}

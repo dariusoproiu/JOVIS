@@ -1,0 +1,29 @@
+name: jovis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5.5
+  - pandas=3.1.1
+  - scipy=1.18.1
+  - matplotlib=3.11.2
+  - rasterio=1.5.2
+  - gdal=3.13.3
+  - pyproj=3.8.0
+  - shapely=2.2.0
+  - geopandas=1.2.0
+  - scikit-image=0.26.0
+  - scikit-learn=1.9.1
+  - opencv=5.0.0
+  - pillow=13.0.0
+  - jupyterlab=4.6.6
+  - ipykernel=7.4.0
+  - pyyaml=6.0.3
+  - requests=2.34.2
+  - tqdm=4.70.1
+  - pytest=9.2.0
+  - pyarrow=26.0.0
+  - xarray=2026.9.0
+  - netcdf4=1.7.5
+  - dask=2026.8.0
+

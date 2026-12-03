@@ -1,0 +1,57 @@
+{
+  "splits": {
+    "train": {
+      "windows": 486,
+      "pairs": 34,
+      "orbits": [
+        22,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        35,
+        36
+      ]
+    },
+    "validation": {
+      "windows": 85,
+      "pairs": 4,
+      "orbits": [
+        25,
+        31
+      ]
+    },
+    "test": {
+      "windows": 137,
+      "pairs": 7,
+      "orbits": [
+        24,
+        33,
+        34
+      ]
+    }
+  },
+  "additions": 24,
+  "dispositions": {
+    "shares_frozen_exposure": 2752,
+    "native_scene_audit": 5,
+    "methane_noise_or_fragmentation": 27,
+    "overlaps_new_view": 53,
+    "native_scene_audit_dense": 3,
+    "native_audit": 16
+  },
+  "provisional": false,
+  "mask_repairs": [
+    {
+      "patch_path": "windows/annotation_JNCR_2019360_24M00020_V01__JNCR_2019360_24C00021_V01_7374.npz",
+      "pixels_removed": 20
+    }
+  ],
+  "legacy_noise_or_support_exclusions": {
+    "train": 320,
+    "validation": 44,
+    "test": 93
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "splits": {
+    "train": {
+      "scenes": 0,
+      "scene_types": {},
+      "pairs": 0,
+      "orbits": [],
+      "instances": 0,
+      "extended_gap": 0,
+      "catalogue_ids": 0
+    },
+    "validation": {
+      "scenes": 0,
+      "scene_types": {},
+      "pairs": 0,
+      "orbits": [],
+      "instances": 0,
+      "extended_gap": 0,
+      "catalogue_ids": 0
+    },
+    "test": {
+      "scenes": 0,
+      "scene_types": {},
+      "pairs": 0,
+      "orbits": [],
+      "instances": 0,
+      "extended_gap": 0,
+      "catalogue_ids": 0
+    }
+  },
+  "rejected": {
+    "inadequate_subject_coverage": 22,
+    "methane_noise_or_fragmentation": 4,
+    "label_centre_unsupported": 1
+  },
+  "provisional": false
+}

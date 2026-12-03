@@ -1,0 +1,9 @@
+orbit,methane,rgb,gap_seconds,subset,labels_verified,raw_products_verified,geometric_screen,pixel_screen,disposition,released_windows
+13,JNCR_2018144_13M00006_V01,JNCR_2018144_13C00005_V01,60.883,close,2,0,overlapping,not_run,pixel_audit_pending,0
+13,JNCR_2018144_13M00008_V01,JNCR_2018144_13C00007_V01,60.855,close,2,0,overlapping,not_run,pixel_audit_pending,0
+13,JNCR_2018144_13M00010_V01,JNCR_2018144_13C00009_V01,60.891,close,2,0,overlapping,not_run,pixel_audit_pending,0
+13,JNCR_2018144_13M00012_V02,JNCR_2018144_13C00011_V01,60.864,close,2,0,overlapping,not_run,pixel_audit_pending,0
+13,JNCR_2018144_13M00014_V02,JNCR_2018144_13C00013_V02,60.913,close,2,0,overlapping,not_run,pixel_audit_pending,0
+14,JNCR_2018197_14M00007_V02,JNCR_2018197_14C00006_V02,59.949,close,2,0,overlapping,not_run,pixel_audit_pending,0
+23,JNCR_2019307_23M00008_V01,JNCR_2019307_23C00007_V01,90.422,close,2,1,overlapping,not_run,pixel_audit_pending,0
+23,JNCR_2019307_23M00011_V01,JNCR_2019307_23C00010_V01,90.406,close,2,1,overlapping,not_run,pixel_audit_pending,0

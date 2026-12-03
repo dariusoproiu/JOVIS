@@ -1,0 +1,12 @@
+{
+  "source_pairs": 46,
+  "counts": {
+    "methane_alignment_unverified": 3795,
+    "spatial_alignment_unverified": 809,
+    "verified_scene_pair": 1924,
+    "insufficient_artifact_free_overlap": 1,
+    "rgb_alignment_unverified": 2
+  },
+  "failed_sources": {},
+  "seconds": 133
+}

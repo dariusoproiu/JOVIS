@@ -1,0 +1,39 @@
+{
+  "splits": {
+    "train": {
+      "scenes": 0,
+      "scene_types": {},
+      "pairs": 0,
+      "orbits": [],
+      "instances": 0,
+      "extended_gap": 0,
+      "catalogue_ids": 0
+    },
+    "validation": {
+      "scenes": 0,
+      "scene_types": {},
+      "pairs": 0,
+      "orbits": [],
+      "instances": 0,
+      "extended_gap": 0,
+      "catalogue_ids": 0
+    },
+    "test": {
+      "scenes": 4,
+      "scene_types": {
+        "consensus_background": 4
+      },
+      "pairs": 1,
+      "orbits": [
+        34
+      ],
+      "instances": 0,
+      "extended_gap": 0,
+      "catalogue_ids": 0
+    }
+  },
+  "rejected": {
+    "inadequate_subject_coverage": 70
+  },
+  "provisional": false
+}

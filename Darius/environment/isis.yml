@@ -1,0 +1,8 @@
+name: isis
+channels:
+  - usgs-astrogeology
+  - conda-forge
+dependencies:
+  - isis=10.0.0=h1f94ec8_1
+  - python=3.13
+

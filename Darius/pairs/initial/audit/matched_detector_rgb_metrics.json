@@ -1,0 +1,259 @@
+{
+  "mode": "rgb",
+  "smoke": false,
+  "threshold": 0.1,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.5549694697062173,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 0.0
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 2.731858174006144,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 0.0
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 2.5655359162224665,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 0.0
+      }
+    },
+    {
+      "epoch": 4,
+      "loss": 2.401253594292535,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.05610561056105612,
+        "false_positives_per_scene": 0.0
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 2.228915399975247,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.04590459045904591,
+        "false_positives_per_scene": 0.0
+      }
+    },
+    {
+      "epoch": 6,
+      "loss": 2.115011519855923,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 0.6666666666666666
+      }
+    },
+    {
+      "epoch": 7,
+      "loss": 1.9344331688351102,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 0.0
+      }
+    },
+    {
+      "epoch": 8,
+      "loss": 1.7900845607121785,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 2.0
+      }
+    },
+    {
+      "epoch": 9,
+      "loss": 1.6866097980075412,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 3.3333333333333335
+      }
+    },
+    {
+      "epoch": 10,
+      "loss": 1.4574478202395968,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 1.3333333333333333
+      }
+    },
+    {
+      "epoch": 11,
+      "loss": 1.2886064714855618,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 3.0
+      }
+    },
+    {
+      "epoch": 12,
+      "loss": 1.0916457308663263,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 1.3333333333333333
+      }
+    },
+    {
+      "epoch": 13,
+      "loss": 0.8954350683424208,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 1.3333333333333333
+      }
+    },
+    {
+      "epoch": 14,
+      "loss": 0.7257542974419064,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 0.6666666666666666
+      }
+    },
+    {
+      "epoch": 15,
+      "loss": 0.5947438346015083,
+      "validation": {
+        "scenes": 3,
+        "labelled_objects": 2,
+        "tp": 0,
+        "fp": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ap50": 0.0,
+        "false_positives_per_scene": 0.6666666666666666
+      }
+    }
+  ],
+  "validation": {
+    "scenes": 3,
+    "labelled_objects": 2,
+    "tp": 1,
+    "fp": 25,
+    "precision": 0.038461538461538464,
+    "recall": 0.5,
+    "ap50": 0.05610561056105612,
+    "false_positives_per_scene": 8.333333333333334
+  },
+  "test": {
+    "scenes": 18,
+    "labelled_objects": 16,
+    "tp": 4,
+    "fp": 92,
+    "precision": 0.041666666666666664,
+    "recall": 0.25,
+    "ap50": 0.041320132013201324,
+    "false_positives_per_scene": 5.111111111111111
+  },
+  "by_flyby": {
+    "33": {
+      "scenes": 13,
+      "labelled_objects": 12,
+      "tp": 2,
+      "fp": 70,
+      "precision": 0.027777777777777776,
+      "recall": 0.16666666666666666,
+      "ap50": 0.012834616795012835,
+      "false_positives_per_scene": 5.384615384615385
+    },
+    "34": {
+      "scenes": 5,
+      "labelled_objects": 4,
+      "tp": 2,
+      "fp": 22,
+      "precision": 0.08333333333333333,
+      "recall": 0.5,
+      "ap50": 0.16831683168316833,
+      "false_positives_per_scene": 4.4
+    }
+  }
+}

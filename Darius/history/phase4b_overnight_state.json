@@ -1,0 +1,18 @@
+﻿{
+    "schema":  "jovis-phase4b-overnight/1",
+    "updated_at":  "2026-11-25T05:20:55.5188115+02:00",
+    "stage":  "automatic_stages_complete",
+    "retry_process_id":  7644,
+    "details":  {
+                    "audit":  {
+                                  "exit_code":  0,
+                                  "stdout":  "D:\\Work\\Development\\ROSPIN\\JOVIS\\data\\phase4\\phase4b_audit_stdout.log",
+                                  "stderr":  "D:\\Work\\Development\\ROSPIN\\JOVIS\\data\\phase4\\phase4b_audit_stderr.log"
+                              },
+                    "recovery":  {
+                                     "exit_code":  0,
+                                     "stdout":  "D:\\Work\\Development\\ROSPIN\\JOVIS\\data\\phase4\\phase4b_recovery_stdout.log",
+                                     "stderr":  "D:\\Work\\Development\\ROSPIN\\JOVIS\\data\\phase4\\phase4b_recovery_stderr.log"
+                                 }
+                }
+}

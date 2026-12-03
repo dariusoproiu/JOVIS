@@ -1,0 +1,29 @@
+{
+  "total": 725,
+  "new_windows": 17,
+  "new_pairs": 7,
+  "new_flybys": [
+    19,
+    22,
+    39,
+    42
+  ],
+  "by_source": {
+    "long_scene_audit": 3,
+    "small_target_scene_audit": 1,
+    "outside_grid_dense": 11,
+    "outside_grid_origin": 1,
+    "outside_grid_shifted": 1
+  },
+  "dispositions": {
+    "fails_noise_or_valid_context": 203,
+    "overlaps_better_new_view": 29,
+    "admitted": 17,
+    "shares_prior_source_exposure": 68
+  },
+  "windows_by_split": {
+    "train": 503,
+    "validation": 85,
+    "test": 137
+  }
+}
