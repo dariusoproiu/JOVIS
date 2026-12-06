@@ -1,4 +1,6 @@
-﻿# Darius | JOVIS project handoff
+# Darius | JOVIS project handoff
+
+**Current handoff:** [December 6 datasets, run commands, and remaining work](phase7_dec06/START_HERE.md). The December 3 notes below are historical.
 
 The main experiment is whole-scene Jovian vortex detection. Compare a custom detector with RGB against the same detector with RGB plus measured JunoCam methane on identical scenes and masks. RGB to measured methane reconstruction is a separate experiment.
 

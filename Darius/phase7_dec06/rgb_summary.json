@@ -1,0 +1,62 @@
+{
+  "rgb_geometry": {
+    "train": {
+      "scenes": 10697,
+      "ellipses": 11160,
+      "backgrounds": 3131,
+      "quarantined": 495
+    },
+    "validation": {
+      "scenes": 1829,
+      "ellipses": 2080,
+      "backgrounds": 407,
+      "quarantined": 154
+    },
+    "test": {
+      "scenes": 2356,
+      "ellipses": 2526,
+      "backgrounds": 642,
+      "quarantined": 209
+    }
+  },
+  "rgb_shape_quality": {
+    "train": {
+      "scenes": 8679,
+      "ellipses": 7371,
+      "backgrounds": 3131,
+      "quarantined": 435
+    },
+    "validation": {
+      "scenes": 1452,
+      "ellipses": 1360,
+      "backgrounds": 407,
+      "quarantined": 143
+    },
+    "test": {
+      "scenes": 1897,
+      "ellipses": 1657,
+      "backgrounds": 642,
+      "quarantined": 192
+    }
+  },
+  "rgb_precise_consensus": {
+    "train": {
+      "scenes": 6979,
+      "ellipses": 4612,
+      "backgrounds": 3131,
+      "quarantined": 394
+    },
+    "validation": {
+      "scenes": 1156,
+      "ellipses": 880,
+      "backgrounds": 407,
+      "quarantined": 135
+    },
+    "test": {
+      "scenes": 1489,
+      "ellipses": 1008,
+      "backgrounds": 642,
+      "quarantined": 177
+    }
+  }
+}

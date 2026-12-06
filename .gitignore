@@ -1,0 +1,32 @@
+# Project data and generated products
+data/
+work/
+outputs/
+models/
+logs/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Planetary image intermediates
+*.cub
+*.lis
+*.IMG
+*.img
+*.LBL
+*.lbl
+*.tif
+*.tiff
+

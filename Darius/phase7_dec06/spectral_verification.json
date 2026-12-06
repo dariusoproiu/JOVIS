@@ -1,0 +1,74 @@
+{
+  "rgb_to_methane": {
+    "stats": {
+      "masked_methane_target_pixels": 361,
+      "scored_pixels": 5548802,
+      "masked_rgb_pixels": 2059,
+      "windows": 695
+    },
+    "split_counts": {
+      "train": 487,
+      "validation": 77,
+      "test": 131
+    },
+    "scopes": {
+      "train": [
+        "19",
+        "22",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "32",
+        "35",
+        "36",
+        "39",
+        "42"
+      ],
+      "validation": [
+        "25",
+        "31"
+      ],
+      "test": [
+        "24",
+        "33",
+        "34"
+      ]
+    },
+    "quarantined_windows": 58
+  },
+  "gap_data": {
+    "stats": {
+      "windows": 565,
+      "marked_rgb_pixels": 5,
+      "estimated_pixels": 1039678,
+      "holdout_cases": 4881,
+      "holdout_measured_pixels": 3146425
+    },
+    "scopes": {
+      "validation": [
+        25,
+        31
+      ],
+      "train": [
+        22,
+        27,
+        28,
+        29,
+        30,
+        32,
+        35,
+        36
+      ],
+      "test": [
+        33,
+        34
+      ]
+    },
+    "preserved_paired_regions": 37,
+    "genuine_gap_examples": 6,
+    "quarantined_windows": 11
+  },
+  "residual_candidates": 0
+}

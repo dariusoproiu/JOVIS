@@ -1,0 +1,427 @@
+{
+  "schema": "jovis-pair-completeness-audit/1",
+  "generated_at": "2026-11-24T00:25:17.412043+00:00",
+  "official_index_volumes_scanned": 36,
+  "raw_rdr_index_rows": 42849,
+  "deduplicated_rdr_products": 41971,
+  "jupiter_filter_counts": {
+    "B": 270,
+    "C": 16032,
+    "G": 513,
+    "H": 71,
+    "M": 10193,
+    "P": 71,
+    "R": 7658,
+    "T": 6477
+  },
+  "strict_core": {
+    "definition": {
+      "maximum_orbit": 46,
+      "maximum_altitude_km_exclusive": 60000,
+      "maximum_gap_seconds": 180,
+      "target": "JUPITER",
+      "methane_filter": "M",
+      "rgb_filter": "C",
+      "exclude_rationale_containing": "content free",
+      "deduplication": "highest product version then newest volume copy"
+    },
+    "recomputed_pairs": 176,
+    "released_pairs": 176,
+    "exact_key_match": true,
+    "missing_from_release": [],
+    "unexpected_in_release": [],
+    "unique_methane": 176,
+    "unique_rgb": 162,
+    "orbits": 42,
+    "minimum_orbit": 1,
+    "maximum_orbit": 46,
+    "all_marked_pre_damage": true
+  },
+  "integrity_and_raw_qc": {
+    "pair_qc_rows": 176,
+    "all_pair_status_validated": true,
+    "all_methane_measured": true,
+    "all_rgb_measured": true,
+    "raw_qc_pass": 170,
+    "raw_qc_quarantine": 6,
+    "raw_qc_total": 176,
+    "raw_qc_partition_matches_core": true
+  },
+  "mission_pairs_by_era": {
+    "core_pre_damage": 176,
+    "exclude_documented_damage": 42,
+    "post_anneal_review_required": 90
+  },
+  "derived_map_products": {
+    "pre_damage_h_products": 45,
+    "pre_damage_h_p_nearest_pairs_within_180s": 45,
+    "note": "H/P are derived global-map products, not additional independent physical observations."
+  },
+  "threshold_sensitivity": [
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 20000,
+      "maximum_gap_seconds": 30,
+      "eligible_methane": 69,
+      "nearest_one_to_one_pairs": 0,
+      "unique_rgb_partners": 0,
+      "all_time_eligible_combinations": 0,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 20000,
+      "maximum_gap_seconds": 60,
+      "eligible_methane": 69,
+      "nearest_one_to_one_pairs": 5,
+      "unique_rgb_partners": 5,
+      "all_time_eligible_combinations": 5,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 20000,
+      "maximum_gap_seconds": 120,
+      "eligible_methane": 69,
+      "nearest_one_to_one_pairs": 66,
+      "unique_rgb_partners": 66,
+      "all_time_eligible_combinations": 113,
+      "methane_with_multiple_rgb_options": 47
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 20000,
+      "maximum_gap_seconds": 180,
+      "eligible_methane": 69,
+      "nearest_one_to_one_pairs": 69,
+      "unique_rgb_partners": 67,
+      "all_time_eligible_combinations": 137,
+      "methane_with_multiple_rgb_options": 53
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 20000,
+      "maximum_gap_seconds": 300,
+      "eligible_methane": 69,
+      "nearest_one_to_one_pairs": 69,
+      "unique_rgb_partners": 67,
+      "all_time_eligible_combinations": 248,
+      "methane_with_multiple_rgb_options": 65
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 20000,
+      "maximum_gap_seconds": 600,
+      "eligible_methane": 69,
+      "nearest_one_to_one_pairs": 69,
+      "unique_rgb_partners": 67,
+      "all_time_eligible_combinations": 492,
+      "methane_with_multiple_rgb_options": 69
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 40000,
+      "maximum_gap_seconds": 30,
+      "eligible_methane": 128,
+      "nearest_one_to_one_pairs": 0,
+      "unique_rgb_partners": 0,
+      "all_time_eligible_combinations": 0,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 40000,
+      "maximum_gap_seconds": 60,
+      "eligible_methane": 128,
+      "nearest_one_to_one_pairs": 6,
+      "unique_rgb_partners": 6,
+      "all_time_eligible_combinations": 6,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 40000,
+      "maximum_gap_seconds": 120,
+      "eligible_methane": 128,
+      "nearest_one_to_one_pairs": 122,
+      "unique_rgb_partners": 119,
+      "all_time_eligible_combinations": 194,
+      "methane_with_multiple_rgb_options": 72
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 40000,
+      "maximum_gap_seconds": 180,
+      "eligible_methane": 128,
+      "nearest_one_to_one_pairs": 128,
+      "unique_rgb_partners": 120,
+      "all_time_eligible_combinations": 240,
+      "methane_with_multiple_rgb_options": 96
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 40000,
+      "maximum_gap_seconds": 300,
+      "eligible_methane": 128,
+      "nearest_one_to_one_pairs": 128,
+      "unique_rgb_partners": 120,
+      "all_time_eligible_combinations": 415,
+      "methane_with_multiple_rgb_options": 121
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 40000,
+      "maximum_gap_seconds": 600,
+      "eligible_methane": 128,
+      "nearest_one_to_one_pairs": 128,
+      "unique_rgb_partners": 120,
+      "all_time_eligible_combinations": 819,
+      "methane_with_multiple_rgb_options": 128
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 60000,
+      "maximum_gap_seconds": 30,
+      "eligible_methane": 176,
+      "nearest_one_to_one_pairs": 2,
+      "unique_rgb_partners": 2,
+      "all_time_eligible_combinations": 2,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 60000,
+      "maximum_gap_seconds": 60,
+      "eligible_methane": 176,
+      "nearest_one_to_one_pairs": 10,
+      "unique_rgb_partners": 10,
+      "all_time_eligible_combinations": 10,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 60000,
+      "maximum_gap_seconds": 120,
+      "eligible_methane": 176,
+      "nearest_one_to_one_pairs": 168,
+      "unique_rgb_partners": 161,
+      "all_time_eligible_combinations": 252,
+      "methane_with_multiple_rgb_options": 83
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 60000,
+      "maximum_gap_seconds": 180,
+      "eligible_methane": 176,
+      "nearest_one_to_one_pairs": 176,
+      "unique_rgb_partners": 162,
+      "all_time_eligible_combinations": 312,
+      "methane_with_multiple_rgb_options": 118
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 60000,
+      "maximum_gap_seconds": 300,
+      "eligible_methane": 176,
+      "nearest_one_to_one_pairs": 176,
+      "unique_rgb_partners": 162,
+      "all_time_eligible_combinations": 534,
+      "methane_with_multiple_rgb_options": 161
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 60000,
+      "maximum_gap_seconds": 600,
+      "eligible_methane": 176,
+      "nearest_one_to_one_pairs": 176,
+      "unique_rgb_partners": 162,
+      "all_time_eligible_combinations": 1040,
+      "methane_with_multiple_rgb_options": 175
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 100000,
+      "maximum_gap_seconds": 30,
+      "eligible_methane": 213,
+      "nearest_one_to_one_pairs": 2,
+      "unique_rgb_partners": 2,
+      "all_time_eligible_combinations": 2,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 100000,
+      "maximum_gap_seconds": 60,
+      "eligible_methane": 213,
+      "nearest_one_to_one_pairs": 15,
+      "unique_rgb_partners": 15,
+      "all_time_eligible_combinations": 15,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 100000,
+      "maximum_gap_seconds": 120,
+      "eligible_methane": 213,
+      "nearest_one_to_one_pairs": 205,
+      "unique_rgb_partners": 198,
+      "all_time_eligible_combinations": 291,
+      "methane_with_multiple_rgb_options": 85
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 100000,
+      "maximum_gap_seconds": 180,
+      "eligible_methane": 213,
+      "nearest_one_to_one_pairs": 213,
+      "unique_rgb_partners": 199,
+      "all_time_eligible_combinations": 354,
+      "methane_with_multiple_rgb_options": 121
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 100000,
+      "maximum_gap_seconds": 300,
+      "eligible_methane": 213,
+      "nearest_one_to_one_pairs": 213,
+      "unique_rgb_partners": 199,
+      "all_time_eligible_combinations": 580,
+      "methane_with_multiple_rgb_options": 167
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 100000,
+      "maximum_gap_seconds": 600,
+      "eligible_methane": 213,
+      "nearest_one_to_one_pairs": 213,
+      "unique_rgb_partners": 199,
+      "all_time_eligible_combinations": 1140,
+      "methane_with_multiple_rgb_options": 208
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 200000,
+      "maximum_gap_seconds": 30,
+      "eligible_methane": 368,
+      "nearest_one_to_one_pairs": 2,
+      "unique_rgb_partners": 2,
+      "all_time_eligible_combinations": 2,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 200000,
+      "maximum_gap_seconds": 60,
+      "eligible_methane": 368,
+      "nearest_one_to_one_pairs": 17,
+      "unique_rgb_partners": 17,
+      "all_time_eligible_combinations": 17,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 200000,
+      "maximum_gap_seconds": 120,
+      "eligible_methane": 368,
+      "nearest_one_to_one_pairs": 348,
+      "unique_rgb_partners": 333,
+      "all_time_eligible_combinations": 444,
+      "methane_with_multiple_rgb_options": 95
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 200000,
+      "maximum_gap_seconds": 180,
+      "eligible_methane": 368,
+      "nearest_one_to_one_pairs": 363,
+      "unique_rgb_partners": 334,
+      "all_time_eligible_combinations": 531,
+      "methane_with_multiple_rgb_options": 146
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 200000,
+      "maximum_gap_seconds": 300,
+      "eligible_methane": 368,
+      "nearest_one_to_one_pairs": 367,
+      "unique_rgb_partners": 335,
+      "all_time_eligible_combinations": 806,
+      "methane_with_multiple_rgb_options": 219
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": 200000,
+      "maximum_gap_seconds": 600,
+      "eligible_methane": 368,
+      "nearest_one_to_one_pairs": 368,
+      "unique_rgb_partners": 336,
+      "all_time_eligible_combinations": 1568,
+      "methane_with_multiple_rgb_options": 324
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": null,
+      "maximum_gap_seconds": 30,
+      "eligible_methane": 7559,
+      "nearest_one_to_one_pairs": 121,
+      "unique_rgb_partners": 121,
+      "all_time_eligible_combinations": 121,
+      "methane_with_multiple_rgb_options": 0
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": null,
+      "maximum_gap_seconds": 60,
+      "eligible_methane": 7559,
+      "nearest_one_to_one_pairs": 3724,
+      "unique_rgb_partners": 3724,
+      "all_time_eligible_combinations": 3725,
+      "methane_with_multiple_rgb_options": 1
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": null,
+      "maximum_gap_seconds": 120,
+      "eligible_methane": 7559,
+      "nearest_one_to_one_pairs": 4142,
+      "unique_rgb_partners": 4127,
+      "all_time_eligible_combinations": 4243,
+      "methane_with_multiple_rgb_options": 100
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": null,
+      "maximum_gap_seconds": 180,
+      "eligible_methane": 7559,
+      "nearest_one_to_one_pairs": 4157,
+      "unique_rgb_partners": 4128,
+      "all_time_eligible_combinations": 4338,
+      "methane_with_multiple_rgb_options": 159
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": null,
+      "maximum_gap_seconds": 300,
+      "eligible_methane": 7559,
+      "nearest_one_to_one_pairs": 4165,
+      "unique_rgb_partners": 4130,
+      "all_time_eligible_combinations": 4636,
+      "methane_with_multiple_rgb_options": 244
+    },
+    {
+      "maximum_orbit": 46,
+      "maximum_altitude_km": null,
+      "maximum_gap_seconds": 600,
+      "eligible_methane": 7559,
+      "nearest_one_to_one_pairs": 4178,
+      "unique_rgb_partners": 4136,
+      "all_time_eligible_combinations": 5463,
+      "methane_with_multiple_rgb_options": 379
+    }
+  ],
+  "generated_outputs": {
+    "strict_rgb_options": "/mnt/d/Work/Development/ROSPIN/JOVIS/phase4_alternate_rgb_candidates.csv",
+    "pre_damage_nearest_pair_universe": "/mnt/d/Work/Development/ROSPIN/JOVIS/phase4_pre_damage_pair_universe.csv",
+    "threshold_sensitivity": "/mnt/d/Work/Development/ROSPIN/JOVIS/phase4_pair_threshold_sensitivity.csv"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "jovis-phase4-summary/1",
+  "updated_at": "2026-11-24T23:53:13.403025+00:00",
+  "queue_size": 170,
+  "counts": {
+    "review": 140,
+    "pass": 29,
+    "failed": 1
+  },
+  "terminal_pairs": 170
+}

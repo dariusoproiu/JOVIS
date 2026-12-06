@@ -1,0 +1,165 @@
+{
+  "protocol": "Four grouped folds with one scored test appearance for each window.",
+  "folds": {
+    "fold_1": {
+      "train": {
+        "windows": 53,
+        "ellipses": 48,
+        "backgrounds": 5,
+        "pairs": 11,
+        "flybys": [
+          28,
+          30,
+          32,
+          33,
+          34,
+          36
+        ]
+      },
+      "validation": {
+        "windows": 8,
+        "ellipses": 6,
+        "backgrounds": 2,
+        "pairs": 2,
+        "flybys": [
+          31
+        ]
+      },
+      "test": {
+        "windows": 20,
+        "ellipses": 18,
+        "backgrounds": 3,
+        "pairs": 5,
+        "flybys": [
+          27,
+          29
+        ]
+      }
+    },
+    "fold_2": {
+      "train": {
+        "windows": 53,
+        "ellipses": 47,
+        "backgrounds": 7,
+        "pairs": 12,
+        "flybys": [
+          27,
+          29,
+          30,
+          31,
+          34,
+          36
+        ]
+      },
+      "validation": {
+        "windows": 8,
+        "ellipses": 7,
+        "backgrounds": 1,
+        "pairs": 2,
+        "flybys": [
+          32
+        ]
+      },
+      "test": {
+        "windows": 20,
+        "ellipses": 18,
+        "backgrounds": 2,
+        "pairs": 4,
+        "flybys": [
+          28,
+          33
+        ]
+      }
+    },
+    "fold_3": {
+      "train": {
+        "windows": 55,
+        "ellipses": 50,
+        "backgrounds": 6,
+        "pairs": 12,
+        "flybys": [
+          27,
+          28,
+          29,
+          32,
+          33,
+          36
+        ]
+      },
+      "validation": {
+        "windows": 8,
+        "ellipses": 6,
+        "backgrounds": 2,
+        "pairs": 2,
+        "flybys": [
+          31
+        ]
+      },
+      "test": {
+        "windows": 18,
+        "ellipses": 16,
+        "backgrounds": 2,
+        "pairs": 4,
+        "flybys": [
+          30,
+          34
+        ]
+      }
+    },
+    "fold_4": {
+      "train": {
+        "windows": 45,
+        "ellipses": 42,
+        "backgrounds": 4,
+        "pairs": 10,
+        "flybys": [
+          28,
+          29,
+          30,
+          33,
+          34
+        ]
+      },
+      "validation": {
+        "windows": 13,
+        "ellipses": 10,
+        "backgrounds": 3,
+        "pairs": 3,
+        "flybys": [
+          27
+        ]
+      },
+      "test": {
+        "windows": 23,
+        "ellipses": 20,
+        "backgrounds": 3,
+        "pairs": 5,
+        "flybys": [
+          31,
+          32,
+          36
+        ]
+      }
+    }
+  },
+  "pooled_windows": 81,
+  "pooled_ellipses": 72,
+  "pooled_flybys": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36
+  ],
+  "checks": {
+    "unique_input_tensors": 81,
+    "matching_mode_inputs": true,
+    "raw_measurements_unchanged_under_common_mask": true,
+    "all_ellipse_target_cells_present": true
+  },
+  "training_started": false
+}

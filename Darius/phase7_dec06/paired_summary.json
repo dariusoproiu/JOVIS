@@ -1,0 +1,90 @@
+{
+  "splits": {
+    "train": {
+      "regions": 43,
+      "ellipses": 39,
+      "paired_acquisitions": 12,
+      "flybys": [
+        27,
+        28,
+        29,
+        30,
+        32,
+        36
+      ]
+    },
+    "validation": {
+      "regions": 8,
+      "ellipses": 6,
+      "paired_acquisitions": 2,
+      "flybys": [
+        31
+      ]
+    },
+    "test": {
+      "regions": 30,
+      "ellipses": 27,
+      "paired_acquisitions": 4,
+      "flybys": [
+        33,
+        34
+      ]
+    }
+  },
+  "added": 44,
+  "admitted_ids": [
+    "X0008",
+    "X0009",
+    "X0011",
+    "X0013",
+    "X0015",
+    "X0018",
+    "X0019",
+    "X0047",
+    "X0057",
+    "X0065",
+    "X0066",
+    "X0068",
+    "X0069",
+    "X0071",
+    "X0072",
+    "X0073",
+    "X0074",
+    "X0076",
+    "X0085",
+    "X0109",
+    "X0113",
+    "X0147",
+    "X0149",
+    "X0150",
+    "X0154",
+    "X0155",
+    "X0160",
+    "X0186",
+    "X0200",
+    "X0201",
+    "X0207",
+    "X0236",
+    "X0237",
+    "X0240",
+    "X0241",
+    "X0260",
+    "X0295",
+    "X0308",
+    "X0309",
+    "X0311",
+    "X0312",
+    "X0314",
+    "X0354",
+    "X0357"
+  ],
+  "new_source_windows": 43,
+  "training_started": false,
+  "merged_scoring_regions": [
+    {
+      "window": "X0065",
+      "included_background": "A061",
+      "overlapping_scored_pixels": 0
+    }
+  ]
+}

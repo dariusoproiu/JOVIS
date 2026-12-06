@@ -1,0 +1,91 @@
+{
+  "pair": "JNCR_2020154_27M00022_V01__JNCR_2020154_27C00023_V01",
+  "grid_identical": true,
+  "channels": {
+    "methane": {
+      "shape": [
+        2678,
+        5414
+      ],
+      "transform": [
+        15149.000205386,
+        0.0,
+        -41008343.55598,
+        0.0,
+        -15149.000205386,
+        64898316.879874
+      ],
+      "crs": "PROJCS[\"Equirectangular JUPITER\",GEOGCS[\"GCS_JUPITER\",DATUM[\"D_JUPITER\",SPHEROID[\"JUPITER_localRadius\",69730279.4134856,0]],PRIMEM[\"Reference_Meridian\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Equirectangular\"],PARAMETER[\"standard_parallel_1\",36.655644404725],PARAMETER[\"central_meridian\",34.299973757044],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "valid_pixels": 8297059
+    },
+    "red": {
+      "shape": [
+        2678,
+        5414
+      ],
+      "transform": [
+        15149.000205386,
+        0.0,
+        -41008343.55598,
+        0.0,
+        -15149.000205386,
+        64898316.879874
+      ],
+      "crs": "PROJCS[\"Equirectangular JUPITER\",GEOGCS[\"GCS_JUPITER\",DATUM[\"D_JUPITER\",SPHEROID[\"JUPITER_localRadius\",69730279.4134856,0]],PRIMEM[\"Reference_Meridian\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Equirectangular\"],PARAMETER[\"standard_parallel_1\",36.655644404725],PARAMETER[\"central_meridian\",34.299973757044],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "valid_pixels": 7590605
+    },
+    "green": {
+      "shape": [
+        2678,
+        5414
+      ],
+      "transform": [
+        15149.000205386,
+        0.0,
+        -41008343.55598,
+        0.0,
+        -15149.000205386,
+        64898316.879874
+      ],
+      "crs": "PROJCS[\"Equirectangular JUPITER\",GEOGCS[\"GCS_JUPITER\",DATUM[\"D_JUPITER\",SPHEROID[\"JUPITER_localRadius\",69730279.4134856,0]],PRIMEM[\"Reference_Meridian\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Equirectangular\"],PARAMETER[\"standard_parallel_1\",36.655644404725],PARAMETER[\"central_meridian\",34.299973757044],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "valid_pixels": 7820620
+    },
+    "blue": {
+      "shape": [
+        2678,
+        5414
+      ],
+      "transform": [
+        15149.000205386,
+        0.0,
+        -41008343.55598,
+        0.0,
+        -15149.000205386,
+        64898316.879874
+      ],
+      "crs": "PROJCS[\"Equirectangular JUPITER\",GEOGCS[\"GCS_JUPITER\",DATUM[\"D_JUPITER\",SPHEROID[\"JUPITER_localRadius\",69730279.4134856,0]],PRIMEM[\"Reference_Meridian\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Equirectangular\"],PARAMETER[\"standard_parallel_1\",36.655644404725],PARAMETER[\"central_meridian\",34.299973757044],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "valid_pixels": 7809374
+    }
+  },
+  "rgb_valid_pixels": 7559068,
+  "methane_valid_pixels": 8297059,
+  "overlap_pixels": 6906870,
+  "overlap_fraction_of_methane": 0.8324479794587456,
+  "overlap_fraction_of_rgb": 0.913719786619197,
+  "analysis_pixels_after_erosion": 6599029,
+  "estimated_shift_rows": 0.0,
+  "estimated_shift_columns": 0.0,
+  "estimated_shift_magnitude_pixels": 0.0,
+  "registration_error": 0.7394099221744299,
+  "phase_difference": -3.610979504318552e-18,
+  "bounded_search_shift_rows": -6,
+  "bounded_search_shift_columns": -6,
+  "bounded_search_shift_magnitude_pixels": 8.48528137423857,
+  "bounded_search_best_edge_correlation": -0.004510395170215951,
+  "bounded_search_zero_shift_edge_correlation": -0.014472438681388625,
+  "ecc_shift_rows": -0.30645087361335754,
+  "ecc_shift_columns": -0.3817334473133087,
+  "ecc_shift_magnitude_pixels": 0.4895227908239745,
+  "ecc_correlation": 0.21164418456400702,
+  "geometric_qc": "pass"
+}
