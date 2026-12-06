@@ -37,6 +37,8 @@ DATA_ROOTS = [
     FROZEN / "rgb_geometry", FROZEN / "rgb_shape_quality", FROZEN / "rgb_precise_consensus",
     FROZEN / "final_photo_audit_2026-12-05" / "photo_adjudication.csv",
     FROZEN / "final_photo_audit_2026-12-05" / "concentric_annotation_candidates.csv",
+    FROZEN / "gap_methane_2026-12-05" / "portable_verification" / "rgb_to_methane",
+    FROZEN / "gap_methane_2026-12-05" / "portable_verification" / "gap_data",
     SOURCES / "mission_search", SOURCES / "jvh_upstream", Path("data/phase5/catalog"),
     Path("data/phase3b/rdr"), Path("data/phase3b_core/labels"), Path("data/phase4/labels"),
 ]
@@ -65,7 +67,9 @@ def data_files():
         if root.is_file():
             yield path
         else:
-            yield from (file.relative_to(ROOT) for file in root.rglob("*") if file.is_file())
+            for file in root.rglob("*"):
+                if ".git" not in file.parts and file.suffix not in {".partial", ".tmp"} and file.is_file():
+                    yield file.relative_to(ROOT)
     yield from (file.relative_to(ROOT) for file in (ROOT / AUDIT).iterdir() if file.is_file())
     for cohort in ("rgb_geometry", "rgb_shape_quality", "rgb_precise_consensus"):
         folder = ROOT / FROZEN / cohort

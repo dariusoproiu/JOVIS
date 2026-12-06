@@ -59,3 +59,12 @@ python scripts/scan_phase7_clean_photos.py runs/rgb_rebuilt runs/rgb_rebuilt_aud
 ```
 
 For further measured-pair exploration, start with the [existing archive census](../pairs/mission/audit/archive_pair_dispositions.csv), the [near-time shortlist](../pairs/priority_eight_near_time.csv) and `data/phase7_sources/mission_search`. Use the pair screening, registration and annotation scripts in [scripts](../../scripts). A new source enters the paired detector only after registration, RGB and methane coverage, independent vortex annotation, and split checks pass.
+
+## Verify the spectral data
+
+Compare candidate v6 against the original frozen measurements. Candidate v5 is retained as review history and already includes target-mask edits.
+
+```powershell
+$original = 'data/phase7_sources/training_ready_2026-12-05/gap_methane_2026-12-05/portable_verification'
+python scripts/verify_phase7_clean_spectral_data.py $original "$d/methane_candidate_v6" runs/spectral_recheck
+```
