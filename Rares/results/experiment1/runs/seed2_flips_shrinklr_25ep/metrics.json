@@ -1,0 +1,448 @@
+{
+  "seed": 2,
+  "augment": true,
+  "shrink_lr": true,
+  "smoke": false,
+  "epochs": 25,
+  "best_epoch": 23,
+  "threshold": 0.4,
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.0003,
+      "loss": 3.8821217970796122,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 801,
+        "fp": 1413,
+        "precision": 0.3617886178861789,
+        "recall": 0.3926470588235294,
+        "ap50": 0.2889941534876513,
+        "false_positives_per_scene": 0.8130034522439585
+      }
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0002988172051971717,
+      "loss": 1.715415243331065,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1451,
+        "fp": 1025,
+        "precision": 0.5860258481421647,
+        "recall": 0.7112745098039216,
+        "ap50": 0.6172272628503717,
+        "false_positives_per_scene": 0.5897583429228999
+      }
+    },
+    {
+      "epoch": 3,
+      "lr": 0.00029528747416929463,
+      "loss": 1.32434239841167,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1592,
+        "fp": 1706,
+        "precision": 0.48271679805942996,
+        "recall": 0.7803921568627451,
+        "ap50": 0.6476093615004256,
+        "false_positives_per_scene": 0.9815880322209436
+      }
+    },
+    {
+      "epoch": 4,
+      "lr": 0.00028946647288323766,
+      "loss": 1.1759691249894577,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1655,
+        "fp": 1134,
+        "precision": 0.5934026532807458,
+        "recall": 0.8112745098039216,
+        "ap50": 0.7427897083258721,
+        "false_positives_per_scene": 0.6524741081703107
+      }
+    },
+    {
+      "epoch": 5,
+      "lr": 0.0002814460020065795,
+      "loss": 1.1020567398658843,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1588,
+        "fp": 1069,
+        "precision": 0.5976665412118931,
+        "recall": 0.7784313725490196,
+        "ap50": 0.6919765219515407,
+        "false_positives_per_scene": 0.6150747986191024
+      }
+    },
+    {
+      "epoch": 6,
+      "lr": 0.0002713525491562421,
+      "loss": 1.0435920796370366,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1676,
+        "fp": 1071,
+        "precision": 0.6101201310520568,
+        "recall": 0.8215686274509804,
+        "ap50": 0.7460511859596273,
+        "false_positives_per_scene": 0.6162255466052935
+      }
+    },
+    {
+      "epoch": 7,
+      "lr": 0.0002593452941132117,
+      "loss": 0.9974505734713459,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1691,
+        "fp": 1292,
+        "precision": 0.5668789808917197,
+        "recall": 0.828921568627451,
+        "ap50": 0.7593647976492627,
+        "false_positives_per_scene": 0.7433831990794016
+      }
+    },
+    {
+      "epoch": 8,
+      "lr": 0.0002456135984623034,
+      "loss": 0.9656190387311345,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1640,
+        "fp": 901,
+        "precision": 0.6454151908697363,
+        "recall": 0.803921568627451,
+        "ap50": 0.730671399652046,
+        "false_positives_per_scene": 0.5184119677790564
+      }
+    },
+    {
+      "epoch": 9,
+      "lr": 0.00023037401924684946,
+      "loss": 0.9510492652729591,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1671,
+        "fp": 832,
+        "precision": 0.6675988813423891,
+        "recall": 0.8191176470588235,
+        "ap50": 0.7610899715126438,
+        "false_positives_per_scene": 0.47871116225546606
+      }
+    },
+    {
+      "epoch": 10,
+      "lr": 0.00021386689373476087,
+      "loss": 0.9088771678725912,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1678,
+        "fp": 610,
+        "precision": 0.7333916083916084,
+        "recall": 0.8225490196078431,
+        "ap50": 0.780822024206848,
+        "false_positives_per_scene": 0.35097813578826237
+      }
+    },
+    {
+      "epoch": 11,
+      "lr": 0.0001963525491562421,
+      "loss": 0.8755238670715243,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1732,
+        "fp": 1138,
+        "precision": 0.6034843205574912,
+        "recall": 0.8490196078431372,
+        "ap50": 0.7874828831256809,
+        "false_positives_per_scene": 0.6547756041426928
+      }
+    },
+    {
+      "epoch": 12,
+      "lr": 0.0001781071971878587,
+      "loss": 0.8569235214393677,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1741,
+        "fp": 1050,
+        "precision": 0.6237907560014332,
+        "recall": 0.8534313725490196,
+        "ap50": 0.7869467552618139,
+        "false_positives_per_scene": 0.6041426927502876
+      }
+    },
+    {
+      "epoch": 13,
+      "lr": 0.000159418577929397,
+      "loss": 0.8338459721904589,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1751,
+        "fp": 983,
+        "precision": 0.6404535479151426,
+        "recall": 0.8583333333333333,
+        "ap50": 0.8067472794932241,
+        "false_positives_per_scene": 0.5655926352128884
+      }
+    },
+    {
+      "epoch": 14,
+      "lr": 0.000140581422070603,
+      "loss": 0.8158375317572748,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1732,
+        "fp": 668,
+        "precision": 0.7216666666666667,
+        "recall": 0.8490196078431372,
+        "ap50": 0.8074672713507459,
+        "false_positives_per_scene": 0.38434982738780205
+      }
+    },
+    {
+      "epoch": 15,
+      "lr": 0.0001218928028121413,
+      "loss": 0.7912735222820864,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1751,
+        "fp": 931,
+        "precision": 0.6528709917971663,
+        "recall": 0.8583333333333333,
+        "ap50": 0.7902387723726775,
+        "false_positives_per_scene": 0.5356731875719217
+      }
+    },
+    {
+      "epoch": 16,
+      "lr": 0.00010364745084375792,
+      "loss": 0.7749787812735589,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1762,
+        "fp": 1065,
+        "precision": 0.6232755571276972,
+        "recall": 0.8637254901960785,
+        "ap50": 0.8004211104588342,
+        "false_positives_per_scene": 0.6127733026467204
+      }
+    },
+    {
+      "epoch": 17,
+      "lr": 8.613310626523909e-05,
+      "loss": 0.7521511271333654,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1754,
+        "fp": 861,
+        "precision": 0.6707456978967495,
+        "recall": 0.8598039215686275,
+        "ap50": 0.8041915028694617,
+        "false_positives_per_scene": 0.4953970080552359
+      }
+    },
+    {
+      "epoch": 18,
+      "lr": 6.962598075315046e-05,
+      "loss": 0.7395062372400695,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1781,
+        "fp": 886,
+        "precision": 0.6677915260592426,
+        "recall": 0.8730392156862745,
+        "ap50": 0.8101421188608662,
+        "false_positives_per_scene": 0.5097813578826237
+      }
+    },
+    {
+      "epoch": 19,
+      "lr": 5.4386401537696536e-05,
+      "loss": 0.7269421594290801,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1754,
+        "fp": 808,
+        "precision": 0.6846213895394223,
+        "recall": 0.8598039215686275,
+        "ap50": 0.8112797866158407,
+        "false_positives_per_scene": 0.46490218642117376
+      }
+    },
+    {
+      "epoch": 20,
+      "lr": 4.06547058867883e-05,
+      "loss": 0.7123795837938336,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1771,
+        "fp": 981,
+        "precision": 0.643531976744186,
+        "recall": 0.8681372549019608,
+        "ap50": 0.8065794767058839,
+        "false_positives_per_scene": 0.5644418872266973
+      }
+    },
+    {
+      "epoch": 21,
+      "lr": 2.8647450843757897e-05,
+      "loss": 0.701579349351249,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1776,
+        "fp": 910,
+        "precision": 0.6612062546537603,
+        "recall": 0.8705882352941177,
+        "ap50": 0.8101306727748443,
+        "false_positives_per_scene": 0.523590333716916
+      }
+    },
+    {
+      "epoch": 22,
+      "lr": 1.855399799342046e-05,
+      "loss": 0.6986645506593427,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1794,
+        "fp": 1051,
+        "precision": 0.6305799648506151,
+        "recall": 0.8794117647058823,
+        "ap50": 0.8121679278696634,
+        "false_positives_per_scene": 0.6047180667433832
+      }
+    },
+    {
+      "epoch": 23,
+      "lr": 1.0533527116762296e-05,
+      "loss": 0.6864154639108183,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1783,
+        "fp": 922,
+        "precision": 0.6591497227356746,
+        "recall": 0.8740196078431373,
+        "ap50": 0.8139914836528084,
+        "false_positives_per_scene": 0.5304948216340621
+      }
+    },
+    {
+      "epoch": 24,
+      "lr": 4.712525830705355e-06,
+      "loss": 0.6789434570303906,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1782,
+        "fp": 961,
+        "precision": 0.6496536638716733,
+        "recall": 0.8735294117647059,
+        "ap50": 0.8119417992673258,
+        "false_positives_per_scene": 0.5529344073647872
+      }
+    },
+    {
+      "epoch": 25,
+      "lr": 1.1827948028283352e-06,
+      "loss": 0.6689949707383382,
+      "validation": {
+        "scenes": 1738,
+        "labelled_objects": 2040,
+        "tp": 1783,
+        "fp": 951,
+        "precision": 0.6521580102414045,
+        "recall": 0.8740196078431373,
+        "ap50": 0.8126898466346363,
+        "false_positives_per_scene": 0.547180667433832
+      }
+    }
+  ],
+  "validation": {
+    "scenes": 1738,
+    "labelled_objects": 2040,
+    "tp": 1644,
+    "fp": 289,
+    "precision": 0.8504914640455251,
+    "recall": 0.8058823529411765,
+    "ap50": 0.8139914836528084,
+    "false_positives_per_scene": 0.16628308400460298
+  },
+  "test": {
+    "scenes": 2153,
+    "labelled_objects": 2449,
+    "tp": 1900,
+    "fp": 369,
+    "precision": 0.8373732921992068,
+    "recall": 0.7758268681094325,
+    "ap50": 0.7948929377972757,
+    "false_positives_per_scene": 0.17138875986994892
+  },
+  "by_flyby": {
+    "PJ14": {
+      "scenes": 629,
+      "labelled_objects": 851,
+      "tp": 640,
+      "fp": 116,
+      "precision": 0.8465608465608465,
+      "recall": 0.7520564042303173,
+      "ap50": 0.7909207580478509,
+      "false_positives_per_scene": 0.18441971383147854
+    },
+    "PJ24": {
+      "scenes": 605,
+      "labelled_objects": 772,
+      "tp": 622,
+      "fp": 127,
+      "precision": 0.8304405874499332,
+      "recall": 0.805699481865285,
+      "ap50": 0.814877213871554,
+      "false_positives_per_scene": 0.20991735537190082
+    },
+    "PJ33": {
+      "scenes": 488,
+      "labelled_objects": 436,
+      "tp": 326,
+      "fp": 77,
+      "precision": 0.8089330024813896,
+      "recall": 0.7477064220183486,
+      "ap50": 0.7456961401399558,
+      "false_positives_per_scene": 0.15778688524590165
+    },
+    "PJ34": {
+      "scenes": 431,
+      "labelled_objects": 390,
+      "tp": 312,
+      "fp": 49,
+      "precision": 0.8642659279778393,
+      "recall": 0.8,
+      "ap50": 0.8375110723323586,
+      "false_positives_per_scene": 0.1136890951276102
+    }
+  }
+}
