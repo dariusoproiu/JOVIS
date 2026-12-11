@@ -1,0 +1,4 @@
+{
+  "torchgeo": "ModuleNotFoundError: No module named 'geopandas'",
+  "dino": "dinov3_convnext_tiny"
+}

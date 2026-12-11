@@ -1,0 +1,11 @@
+split,scope,metric,mean,seed_spread,seeds
+validation,all,box_ap50,0.815,0.001,3
+test,all,box_ap50,0.786,0.007,3
+test,all,precision_at_0.4,0.843,0.007,3
+test,all,recall_at_0.4,0.769,0.007,3
+test,all,f1_at_0.4,0.804,0.001,3
+test,all,false_positives_per_photo_at_0.4,0.164,0.009,3
+test,PJ14,box_ap50,0.790,0.003,3
+test,PJ24,box_ap50,0.799,0.024,3
+test,PJ33,box_ap50,0.744,0.011,3
+test,PJ34,box_ap50,0.822,0.025,3

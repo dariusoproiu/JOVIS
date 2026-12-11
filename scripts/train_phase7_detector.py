@@ -55,13 +55,14 @@ def paired_inputs(source, use_stretch=False, use_filled=False):
 
 class Scenes(Dataset):
     def __init__(self, path, records, methane, augment=False, rgb_size=None, geometry=False, paired_stretch=False,
-                 methane_fill=False):
+                 methane_fill=False, prepared=None):
         self.path, self.records, self.methane = path, records, methane
         self.augment = augment
         self.rgb_size = rgb_size
         self.geometry = geometry
         self.paired_stretch = paired_stretch
         self.methane_fill = methane_fill
+        self.prepared = prepared
 
     def __len__(self):
         return len(self.records)
@@ -69,7 +70,9 @@ class Scenes(Dataset):
     def __getitem__(self, index):
         scene = self.records[index]
         size_scale = 1.0
-        if "tensor" in scene:
+        if self.prepared is not None:
+            inputs, scored = self.prepared[scene["id"]]
+        elif "tensor" in scene:
             with np.load(self.path / scene["tensor"]) as source:
                 inputs = paired_inputs(source, self.paired_stretch, self.methane_fill)
                 scored = source["score_mask"]
@@ -86,7 +89,7 @@ class Scenes(Dataset):
                 scored = np.asarray(image).astype(bool)
             inputs = np.zeros((4, *scored.shape), np.float32)
             inputs[:3] = rgb.transpose(2, 0, 1)
-        if not self.methane:
+        if self.prepared is None and not self.methane:
             inputs[3] = 0
         box_coordinates = np.array([obj["box_xyxy"] for obj in scene["objects"]], dtype=float).reshape(-1,4) * size_scale
         angle_sign = 1.0

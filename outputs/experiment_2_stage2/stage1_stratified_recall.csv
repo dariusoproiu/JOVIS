@@ -1,0 +1,43 @@
+track,dimension,group,variant,objects,recall_mean,recall_std
+Fixed warm start,contrast,Bright CH4,A,7,0.09523809523809523,0.1649572197684645
+Fixed warm start,contrast,Bright CH4,B,7,0.047619047619047616,0.08247860988423225
+Fixed warm start,contrast,Bright CH4,C,7,0.09523809523809523,0.1649572197684645
+Fixed warm start,contrast,Dark CH4,A,9,0.2962962962962963,0.27962349760262034
+Fixed warm start,contrast,Dark CH4,B,9,0.1851851851851852,0.16972502573910517
+Fixed warm start,contrast,Dark CH4,C,9,0.3703703703703704,0.1697250257391052
+Fixed warm start,contrast,Low RGB contrast,A,11,0.3333333333333333,0.13886593015017695
+Fixed warm start,contrast,Low RGB contrast,B,11,0.30303030303030304,0.05248638810814782
+Fixed warm start,contrast,Low RGB contrast,C,11,0.3636363636363636,0.09090909090909091
+Fixed warm start,coverage,>70%,A,27,0.25925925925925924,0.18518518518518517
+Fixed warm start,coverage,>70%,B,27,0.19753086419753085,0.05657500857970173
+Fixed warm start,coverage,>70%,C,27,0.2962962962962963,0.12830005981991682
+Fixed warm start,size,Large,A,13,0.17948717948717952,0.1175019408963036
+Fixed warm start,size,Large,B,13,0.10256410256410257,0.04441155916843275
+Fixed warm start,size,Large,C,13,0.20512820512820515,0.0888231183368655
+Fixed warm start,size,Medium,A,9,0.2962962962962963,0.16972502573910517
+Fixed warm start,size,Medium,B,9,0.2222222222222222,0.1111111111111111
+Fixed warm start,size,Medium,C,9,0.2962962962962963,0.12830005981991682
+Fixed warm start,size,Small,A,5,0.4000000000000001,0.4
+Fixed warm start,size,Small,B,5,0.4000000000000001,6.798699777552591e-17
+Fixed warm start,size,Small,C,5,0.5333333333333333,0.23094010767585033
+Grouped CV from scratch,contrast,Bright CH4,A,16,0.20833333333333334,0.07216878364870322
+Grouped CV from scratch,contrast,Bright CH4,B,16,0.16666666666666666,0.09547032697824666
+Grouped CV from scratch,contrast,Bright CH4,C,16,0.14583333333333334,0.036084391824351615
+Grouped CV from scratch,contrast,Dark CH4,A,17,0.0196078431372549,0.03396178054056622
+Grouped CV from scratch,contrast,Dark CH4,B,17,0.0,0.0
+Grouped CV from scratch,contrast,Dark CH4,C,17,0.0,0.0
+Grouped CV from scratch,contrast,Low RGB contrast,A,39,0.17094017094017092,0.07833462726420237
+Grouped CV from scratch,contrast,Low RGB contrast,B,39,0.1282051282051282,0.025641025641025647
+Grouped CV from scratch,contrast,Low RGB contrast,C,39,0.1623931623931624,0.053376051268362375
+Grouped CV from scratch,coverage,>70%,A,72,0.14351851851851852,0.04464653130089331
+Grouped CV from scratch,coverage,>70%,B,72,0.10648148148148147,0.028912027770362957
+Grouped CV from scratch,coverage,>70%,C,72,0.12037037037037036,0.03495293720032755
+Grouped CV from scratch,size,Large,A,25,0.22666666666666668,0.10066445913694333
+Grouped CV from scratch,size,Large,B,25,0.17333333333333334,0.11547005383792515
+Grouped CV from scratch,size,Large,C,25,0.18666666666666668,0.061101009266077866
+Grouped CV from scratch,size,Medium,A,24,0.18055555555555555,0.08673608331108887
+Grouped CV from scratch,size,Medium,B,24,0.125,0.11023963796102462
+Grouped CV from scratch,size,Medium,C,24,0.16666666666666666,0.11023963796102462
+Grouped CV from scratch,size,Small,A,23,0.014492753623188406,0.025102185616940248
+Grouped CV from scratch,size,Small,B,23,0.014492753623188406,0.025102185616940248
+Grouped CV from scratch,size,Small,C,23,0.0,0.0

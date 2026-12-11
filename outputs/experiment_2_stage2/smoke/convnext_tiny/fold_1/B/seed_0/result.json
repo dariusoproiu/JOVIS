@@ -1,0 +1,83 @@
+{
+  "architecture": "convnext_tiny",
+  "fold": "fold_1",
+  "variant": "B",
+  "seed": 0,
+  "epochs": 2,
+  "best_epoch": 1,
+  "validation_ellipse_ap50": 0.0,
+  "threshold": 0.8,
+  "test": {
+    "box": {
+      "ap50": 0.0,
+      "ap75": 0.0,
+      "ap50_95": 0.0,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_window": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "objects": 6,
+      "windows": 8
+    },
+    "ellipse": {
+      "ap50": 0.0,
+      "ap75": 0.0,
+      "ap50_95": 0.0,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fp_window": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "objects": 6,
+      "windows": 8,
+      "ellipse_iou": null,
+      "center_px": null,
+      "major_pct": null,
+      "minor_pct": null,
+      "angle_deg": null
+    }
+  },
+  "test_ids": [
+    "A007",
+    "A016",
+    "A019",
+    "A020",
+    "B006",
+    "S00014",
+    "X0109",
+    "X0113"
+  ],
+  "predictions": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 5.620261192321777,
+      "val_ellipse_ap50": 0.0
+    },
+    {
+      "epoch": 2,
+      "loss": 4.9355645179748535,
+      "val_ellipse_ap50": 0.0
+    }
+  ],
+  "replay_exact": true,
+  "gradient_norms": [
+    6.419984340667725,
+    11.228058815002441
+  ],
+  "step_zero_exact": true,
+  "best_sha256": "90ca2fa57f7aad1817791296e45646d7da4d6de951f5599fd8c09c20a581300e",
+  "seconds": 9.08
+}

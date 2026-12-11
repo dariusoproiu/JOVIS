@@ -1,18 +1,65 @@
-# Project data and generated products
+# Publish lightweight outputs and documentation
+/outputs/**
+!/outputs/**/
+!/outputs/**/*.md
+!/outputs/**/*.csv
+!/outputs/**/*.png
+!/outputs/**/*.jpg
+!/outputs/**/*.jpeg
+!/outputs/**/*.json
+!/docs/
+!/docs/**
+
+# Project data, generated products and local dependencies
 data/
 work/
-outputs/
 models/
 logs/
+third_party/
+experiment_2_inputs/
+.cache/
+cache/
+caches/
 
-# Python
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.netrc
+.git-credentials
+
+# Weights, datasets and archives
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.npy
+*.npz
+*.fits
+*.fit
+*.fts
+*.h5
+*.hdf5
+*.zip
+*.tar*
+*.7z
+*.gz
+*.rar
+
+# Python and raw training logs
 .venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+*.tfevents*
 
 # Editors and operating systems
 .idea/
@@ -29,4 +76,3 @@ Thumbs.db
 *.lbl
 *.tif
 *.tiff
-

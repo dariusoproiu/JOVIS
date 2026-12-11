@@ -1,0 +1,109 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.5455479621887207,
+      "ellipse_ap50": 0.7038331651754908,
+      "seconds": 98.9
+    },
+    {
+      "epoch": 2,
+      "loss": 1.7760107517242432,
+      "ellipse_ap50": 0.7892096309500645,
+      "seconds": 171.0
+    },
+    {
+      "epoch": 3,
+      "loss": 1.5026191473007202,
+      "ellipse_ap50": 0.811299802209631,
+      "seconds": 245.1
+    },
+    {
+      "epoch": 4,
+      "loss": 1.388336420059204,
+      "ellipse_ap50": 0.8312846878898956,
+      "seconds": 292.1
+    },
+    {
+      "epoch": 5,
+      "loss": 1.357975959777832,
+      "ellipse_ap50": 0.8381168816885703,
+      "seconds": 337.6
+    },
+    {
+      "epoch": 6,
+      "loss": 1.2849957942962646,
+      "ellipse_ap50": 0.8314494094580936,
+      "seconds": 383.7
+    },
+    {
+      "epoch": 7,
+      "loss": 1.2163193225860596,
+      "ellipse_ap50": 0.8295441557121725,
+      "seconds": 429.8
+    },
+    {
+      "epoch": 8,
+      "loss": 1.1708242893218994,
+      "ellipse_ap50": 0.8227832885959502,
+      "seconds": 474.8
+    },
+    {
+      "epoch": 9,
+      "loss": 1.1001371145248413,
+      "ellipse_ap50": 0.844455056974182,
+      "seconds": 530.3
+    },
+    {
+      "epoch": 10,
+      "loss": 1.0304194688796997,
+      "ellipse_ap50": 0.834341658935076,
+      "seconds": 597.0
+    },
+    {
+      "epoch": 11,
+      "loss": 0.9633805751800537,
+      "ellipse_ap50": 0.832390720067879,
+      "seconds": 660.6
+    },
+    {
+      "epoch": 12,
+      "loss": 0.8752727508544922,
+      "ellipse_ap50": 0.8210213623108104,
+      "seconds": 706.7
+    },
+    {
+      "epoch": 13,
+      "loss": 0.8027024269104004,
+      "ellipse_ap50": 0.8237375818373529,
+      "seconds": 752.3
+    }
+  ],
+  "best_epoch": 9,
+  "complete": true,
+  "train_flybys": [
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    35
+  ],
+  "validation_flybys": [
+    17,
+    25
+  ],
+  "train_images": 8003,
+  "validation_images": 952,
+  "train_vortices": 8970,
+  "validation_vortices": 1069,
+  "plateau_patience": 4,
+  "max_epochs": 18
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "arm": "early",
+    "ellipse_ap50": 0.7574345770089318,
+    "reference_ap50": 0.7955316322458612,
+    "ellipse_ap50_delta_ci_low": -0.16010726419801385,
+    "angle_error_delta": -1.790002043729936,
+    "eligible": false
+  },
+  {
+    "arm": "gated",
+    "ellipse_ap50": 0.7118172026007772,
+    "reference_ap50": 0.7955316322458612,
+    "ellipse_ap50_delta_ci_low": -0.24319599319232996,
+    "angle_error_delta": -2.4549201671097114,
+    "eligible": false
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "upstream_dofa.py",
+    "url": "https://raw.githubusercontent.com/microsoft/torchgeo/cd22582724d8107fe4184b8f2b074844e947c96e/torchgeo/models/dofa.py",
+    "sha256": "5aa4fe455253a0f791a761ab7d32e090e928987cc0ec337c0a33b32975f542c2",
+    "bytes": 17355
+  },
+  {
+    "name": "upstream_dformer.py",
+    "url": "https://raw.githubusercontent.com/VCIP-RGBD/DFormer/e56c801dbae05ff941fcdf26cc25155300a750ee/models/encoders/DFormerv2.py",
+    "sha256": "1dd6ba9948c23e91d36f350e3d66219d65ba9a7d5ca14f838149cd2b399be606",
+    "bytes": 23437
+  },
+  {
+    "name": "dofa_base.pth",
+    "url": "https://huggingface.co/torchgeo/dofa/resolve/b8db318b64a90b9e085ec04ba8851233c5893666/dofa_base_patch16_224-a0275954.pth",
+    "sha256": "a027595480a4b0641d0be330d876034439bcb6ead8b9ce10f4949227426856c6",
+    "bytes": 445295690
+  },
+  {
+    "name": "dinov2_reg.safetensors",
+    "url": "https://huggingface.co/timm/vit_small_patch14_reg4_dinov2.lvd142m/resolve/c04b5193082a8d5b0c4856c7937384a48136c5de/model.safetensors",
+    "sha256": "dca70548ecd7b03ffba6172c4db403014511b5ee6073f9fca72ba9e6e602a25d",
+    "bytes": 88245200
+  },
+  {
+    "name": "dformerv2_small.pth",
+    "url": "https://huggingface.co/bbynku/DFormerv2/resolve/96758d4740d13ae36ee54aabbfe3f3b5e3053e6c/DFormerv2/pretrained/DFormerv2_Small_pretrained.pth",
+    "sha256": "19116988fc86dc9f3e879282237941e11b9b1b5c480edb51e92807311dbc11a6",
+    "bytes": 110203103
+  },
+  {
+    "name": "dinov3_convnext_tiny.pt",
+    "sha256": "6715ca96f3002c990f739647e779f1f9cb7635dc0e499cda52aa07f60e7c684a",
+    "bytes": 111342899,
+    "url": "https://huggingface.co/timm/convnext_tiny.dinov3_lvd1689m",
+    "revision": "39c7bb32f83c11bbb13cb23058f8852a4dac88ed"
+  },
+  {
+    "name": "DFormer repository",
+    "url": "https://github.com/VCIP-RGBD/DFormer",
+    "cloned_commit": "e3273009b759b578945483828ff315d560be94c9"
+  }
+]

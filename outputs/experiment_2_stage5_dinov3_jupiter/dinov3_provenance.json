@@ -1,0 +1,18 @@
+{
+  "arch": "convnext_tiny.dinov3_lvd1689m",
+  "tensors": 178,
+  "input_size": 256,
+  "fp32_max_error_by_scale": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "source": {
+    "name": "dinov3_convnext_tiny.pt",
+    "sha256": "6715ca96f3002c990f739647e779f1f9cb7635dc0e499cda52aa07f60e7c684a",
+    "bytes": 111342899,
+    "url": "https://huggingface.co/timm/convnext_tiny.dinov3_lvd1689m",
+    "revision": "39c7bb32f83c11bbb13cb23058f8852a4dac88ed"
+  }
+}

@@ -1,0 +1,892 @@
+track,fold,window,object_index,variant,seed,detected,methane_coverage,methane_core_minus_ring,rgb_core_ring_contrast,area_px2,coverage_group,contrast_group,size_group
+Fixed warm start,fixed,A027,0,A,0,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,A042,0,A,0,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,A062,0,A,0,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Fixed warm start,fixed,A074,0,A,0,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Fixed warm start,fixed,B044,0,A,0,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,B046,0,A,0,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,S00075,0,A,0,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,G00084_shifted,0,A,0,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0008,0,A,0,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0009,0,A,0,True,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0011,0,A,0,True,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Fixed warm start,fixed,X0013,0,A,0,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0015,0,A,0,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0018,0,A,0,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0019,0,A,0,True,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0047,0,A,0,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0057,0,A,0,True,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0065,0,A,0,True,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Fixed warm start,fixed,X0066,0,A,0,True,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0068,0,A,0,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0069,0,A,0,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0071,0,A,0,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0072,0,A,0,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0073,0,A,0,True,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0074,0,A,0,True,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0076,0,A,0,True,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0085,0,A,0,True,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Large
+Fixed warm start,fixed,A027,0,A,1,True,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,A042,0,A,1,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,A062,0,A,1,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Fixed warm start,fixed,A074,0,A,1,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Fixed warm start,fixed,B044,0,A,1,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,B046,0,A,1,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,S00075,0,A,1,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,G00084_shifted,0,A,1,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0008,0,A,1,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0009,0,A,1,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0011,0,A,1,True,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Fixed warm start,fixed,X0013,0,A,1,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0015,0,A,1,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0018,0,A,1,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0019,0,A,1,True,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0047,0,A,1,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0057,0,A,1,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0065,0,A,1,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Fixed warm start,fixed,X0066,0,A,1,True,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0068,0,A,1,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0069,0,A,1,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0071,0,A,1,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0072,0,A,1,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0073,0,A,1,True,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0074,0,A,1,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0076,0,A,1,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0085,0,A,1,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Large
+Fixed warm start,fixed,A027,0,A,2,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,A042,0,A,2,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,A062,0,A,2,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Fixed warm start,fixed,A074,0,A,2,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Fixed warm start,fixed,B044,0,A,2,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,B046,0,A,2,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,S00075,0,A,2,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,G00084_shifted,0,A,2,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0008,0,A,2,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0009,0,A,2,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0011,0,A,2,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Fixed warm start,fixed,X0013,0,A,2,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0015,0,A,2,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0018,0,A,2,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0019,0,A,2,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0047,0,A,2,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0057,0,A,2,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0065,0,A,2,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Fixed warm start,fixed,X0066,0,A,2,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0068,0,A,2,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0069,0,A,2,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0071,0,A,2,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0072,0,A,2,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0073,0,A,2,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0074,0,A,2,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0076,0,A,2,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0085,0,A,2,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Large
+Fixed warm start,fixed,A027,0,B,0,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,A042,0,B,0,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,A062,0,B,0,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Fixed warm start,fixed,A074,0,B,0,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Fixed warm start,fixed,B044,0,B,0,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,B046,0,B,0,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,S00075,0,B,0,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,G00084_shifted,0,B,0,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0008,0,B,0,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0009,0,B,0,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0011,0,B,0,True,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Fixed warm start,fixed,X0013,0,B,0,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0015,0,B,0,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0018,0,B,0,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0019,0,B,0,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0047,0,B,0,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0057,0,B,0,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0065,0,B,0,True,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Fixed warm start,fixed,X0066,0,B,0,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0068,0,B,0,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0069,0,B,0,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0071,0,B,0,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0072,0,B,0,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0073,0,B,0,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0074,0,B,0,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0076,0,B,0,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0085,0,B,0,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Large
+Fixed warm start,fixed,A027,0,B,1,True,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,A042,0,B,1,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,A062,0,B,1,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Fixed warm start,fixed,A074,0,B,1,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Fixed warm start,fixed,B044,0,B,1,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,B046,0,B,1,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,S00075,0,B,1,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,G00084_shifted,0,B,1,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0008,0,B,1,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0009,0,B,1,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0011,0,B,1,True,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Fixed warm start,fixed,X0013,0,B,1,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0015,0,B,1,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0018,0,B,1,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0019,0,B,1,True,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0047,0,B,1,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0057,0,B,1,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0065,0,B,1,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Fixed warm start,fixed,X0066,0,B,1,True,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0068,0,B,1,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0069,0,B,1,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0071,0,B,1,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0072,0,B,1,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0073,0,B,1,True,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0074,0,B,1,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0076,0,B,1,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0085,0,B,1,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Large
+Fixed warm start,fixed,A027,0,B,2,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,A042,0,B,2,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,A062,0,B,2,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Fixed warm start,fixed,A074,0,B,2,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Fixed warm start,fixed,B044,0,B,2,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,B046,0,B,2,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,S00075,0,B,2,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,G00084_shifted,0,B,2,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0008,0,B,2,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0009,0,B,2,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0011,0,B,2,True,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Fixed warm start,fixed,X0013,0,B,2,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0015,0,B,2,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0018,0,B,2,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0019,0,B,2,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0047,0,B,2,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0057,0,B,2,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0065,0,B,2,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Fixed warm start,fixed,X0066,0,B,2,True,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0068,0,B,2,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0069,0,B,2,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0071,0,B,2,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0072,0,B,2,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0073,0,B,2,True,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0074,0,B,2,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0076,0,B,2,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0085,0,B,2,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Large
+Fixed warm start,fixed,A027,0,C,0,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,A042,0,C,0,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,A062,0,C,0,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Fixed warm start,fixed,A074,0,C,0,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Fixed warm start,fixed,B044,0,C,0,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,B046,0,C,0,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,S00075,0,C,0,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,G00084_shifted,0,C,0,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0008,0,C,0,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0009,0,C,0,True,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0011,0,C,0,True,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Fixed warm start,fixed,X0013,0,C,0,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0015,0,C,0,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0018,0,C,0,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0019,0,C,0,True,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0047,0,C,0,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0057,0,C,0,True,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0065,0,C,0,True,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Fixed warm start,fixed,X0066,0,C,0,True,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0068,0,C,0,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0069,0,C,0,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0071,0,C,0,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0072,0,C,0,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0073,0,C,0,True,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0074,0,C,0,True,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0076,0,C,0,True,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0085,0,C,0,True,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Large
+Fixed warm start,fixed,A027,0,C,1,True,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,A042,0,C,1,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,A062,0,C,1,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Fixed warm start,fixed,A074,0,C,1,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Fixed warm start,fixed,B044,0,C,1,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,B046,0,C,1,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,S00075,0,C,1,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,G00084_shifted,0,C,1,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0008,0,C,1,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0009,0,C,1,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0011,0,C,1,True,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Fixed warm start,fixed,X0013,0,C,1,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0015,0,C,1,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0018,0,C,1,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0019,0,C,1,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0047,0,C,1,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0057,0,C,1,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0065,0,C,1,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Fixed warm start,fixed,X0066,0,C,1,True,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0068,0,C,1,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0069,0,C,1,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0071,0,C,1,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0072,0,C,1,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0073,0,C,1,True,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0074,0,C,1,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0076,0,C,1,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0085,0,C,1,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Large
+Fixed warm start,fixed,A027,0,C,2,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,A042,0,C,2,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,A062,0,C,2,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Fixed warm start,fixed,A074,0,C,2,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Fixed warm start,fixed,B044,0,C,2,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,B046,0,C,2,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,S00075,0,C,2,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,G00084_shifted,0,C,2,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0008,0,C,2,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0009,0,C,2,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0011,0,C,2,True,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Fixed warm start,fixed,X0013,0,C,2,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0015,0,C,2,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Medium
+Fixed warm start,fixed,X0018,0,C,2,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0019,0,C,2,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0047,0,C,2,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0057,0,C,2,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Medium
+Fixed warm start,fixed,X0065,0,C,2,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Fixed warm start,fixed,X0066,0,C,2,True,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0068,0,C,2,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Fixed warm start,fixed,X0069,0,C,2,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0071,0,C,2,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0072,0,C,2,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0073,0,C,2,True,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Fixed warm start,fixed,X0074,0,C,2,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Fixed warm start,fixed,X0076,0,C,2,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Fixed warm start,fixed,X0085,0,C,2,True,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,A115,0,A,0,True,0.9782082324455206,-2.0,0.0028635662,775.9734,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,B063,0,A,0,False,1.0,-8.0,0.012887478,1253.4955,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,B090,0,A,0,True,1.0,9.0,0.041945934,1017.7887,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,C006,0,A,0,False,0.9773584905660377,-3.0,0.03796959,494.2395,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,C009,0,A,0,False,1.0,-2.0,0.06291628,1130.6941,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,G00099,0,A,0,False,0.9994686503719448,13.0,0.028097788,1806.416,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0147,0,A,0,False,0.9606879606879607,-61.0,0.06214126,376.99111843077515,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_1,X0149,0,A,0,False,0.9875601926163724,28.0,0.045353252,2412.743157956961,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0150,0,A,0,False,1.0,-19.0,0.13886197,1156.1060965210438,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,X0154,0,A,0,False,1.0,-5.0,0.015622616,345.5751918948772,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0155,0,A,0,True,1.0,17.0,0.08398517,791.6813487046279,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_1,X0160,0,A,0,False,0.9912280701754386,18.5,0.04542621,640.8849013323179,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0186,0,A,0,False,0.9588138385502472,6.0,0.005990982,565.4866776461628,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0236,0,A,0,False,1.0,23.0,0.08051586,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_1,X0237,0,A,0,False,1.0,-43.0,0.07759714,219.9114857512855,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,X0240,0,A,0,False,1.0,-22.0,0.051849525,188.49555921538757,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0240,1,A,0,False,0.994413407821229,-26.0,0.015685558,150.79644737231007,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0241,0,A,0,False,1.0,-8.0,0.06977495,226.1946710584651,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,A115,0,A,1,False,0.9782082324455206,-2.0,0.0028635662,775.9734,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,B063,0,A,1,False,1.0,-8.0,0.012887478,1253.4955,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,B090,0,A,1,False,1.0,9.0,0.041945934,1017.7887,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,C006,0,A,1,False,0.9773584905660377,-3.0,0.03796959,494.2395,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,C009,0,A,1,False,1.0,-2.0,0.06291628,1130.6941,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,G00099,0,A,1,False,0.9994686503719448,13.0,0.028097788,1806.416,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0147,0,A,1,False,0.9606879606879607,-61.0,0.06214126,376.99111843077515,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_1,X0149,0,A,1,False,0.9875601926163724,28.0,0.045353252,2412.743157956961,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0150,0,A,1,False,1.0,-19.0,0.13886197,1156.1060965210438,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,X0154,0,A,1,False,1.0,-5.0,0.015622616,345.5751918948772,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0155,0,A,1,False,1.0,17.0,0.08398517,791.6813487046279,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_1,X0160,0,A,1,False,0.9912280701754386,18.5,0.04542621,640.8849013323179,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0186,0,A,1,False,0.9588138385502472,6.0,0.005990982,565.4866776461628,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0236,0,A,1,False,1.0,23.0,0.08051586,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_1,X0237,0,A,1,False,1.0,-43.0,0.07759714,219.9114857512855,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,X0240,0,A,1,False,1.0,-22.0,0.051849525,188.49555921538757,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0240,1,A,1,False,0.994413407821229,-26.0,0.015685558,150.79644737231007,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0241,0,A,1,False,1.0,-8.0,0.06977495,226.1946710584651,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,A115,0,A,2,False,0.9782082324455206,-2.0,0.0028635662,775.9734,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,B063,0,A,2,False,1.0,-8.0,0.012887478,1253.4955,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,B090,0,A,2,True,1.0,9.0,0.041945934,1017.7887,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,C006,0,A,2,False,0.9773584905660377,-3.0,0.03796959,494.2395,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,C009,0,A,2,False,1.0,-2.0,0.06291628,1130.6941,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,G00099,0,A,2,False,0.9994686503719448,13.0,0.028097788,1806.416,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0147,0,A,2,False,0.9606879606879607,-61.0,0.06214126,376.99111843077515,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_1,X0149,0,A,2,False,0.9875601926163724,28.0,0.045353252,2412.743157956961,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0150,0,A,2,False,1.0,-19.0,0.13886197,1156.1060965210438,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,X0154,0,A,2,False,1.0,-5.0,0.015622616,345.5751918948772,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0155,0,A,2,False,1.0,17.0,0.08398517,791.6813487046279,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_1,X0160,0,A,2,False,0.9912280701754386,18.5,0.04542621,640.8849013323179,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0186,0,A,2,False,0.9588138385502472,6.0,0.005990982,565.4866776461628,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0236,0,A,2,False,1.0,23.0,0.08051586,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_1,X0237,0,A,2,False,1.0,-43.0,0.07759714,219.9114857512855,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,X0240,0,A,2,False,1.0,-22.0,0.051849525,188.49555921538757,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0240,1,A,2,False,0.994413407821229,-26.0,0.015685558,150.79644737231007,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0241,0,A,2,False,1.0,-8.0,0.06977495,226.1946710584651,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,A115,0,B,0,True,0.9782082324455206,-2.0,0.0028635662,775.9734,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,B063,0,B,0,False,1.0,-8.0,0.012887478,1253.4955,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,B090,0,B,0,True,1.0,9.0,0.041945934,1017.7887,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,C006,0,B,0,False,0.9773584905660377,-3.0,0.03796959,494.2395,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,C009,0,B,0,False,1.0,-2.0,0.06291628,1130.6941,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,G00099,0,B,0,False,0.9994686503719448,13.0,0.028097788,1806.416,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0147,0,B,0,False,0.9606879606879607,-61.0,0.06214126,376.99111843077515,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_1,X0149,0,B,0,False,0.9875601926163724,28.0,0.045353252,2412.743157956961,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0150,0,B,0,False,1.0,-19.0,0.13886197,1156.1060965210438,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,X0154,0,B,0,False,1.0,-5.0,0.015622616,345.5751918948772,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0155,0,B,0,True,1.0,17.0,0.08398517,791.6813487046279,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_1,X0160,0,B,0,False,0.9912280701754386,18.5,0.04542621,640.8849013323179,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0186,0,B,0,False,0.9588138385502472,6.0,0.005990982,565.4866776461628,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0236,0,B,0,False,1.0,23.0,0.08051586,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_1,X0237,0,B,0,False,1.0,-43.0,0.07759714,219.9114857512855,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,X0240,0,B,0,False,1.0,-22.0,0.051849525,188.49555921538757,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0240,1,B,0,False,0.994413407821229,-26.0,0.015685558,150.79644737231007,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0241,0,B,0,False,1.0,-8.0,0.06977495,226.1946710584651,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,A115,0,B,1,False,0.9782082324455206,-2.0,0.0028635662,775.9734,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,B063,0,B,1,False,1.0,-8.0,0.012887478,1253.4955,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,B090,0,B,1,False,1.0,9.0,0.041945934,1017.7887,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,C006,0,B,1,False,0.9773584905660377,-3.0,0.03796959,494.2395,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,C009,0,B,1,False,1.0,-2.0,0.06291628,1130.6941,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,G00099,0,B,1,False,0.9994686503719448,13.0,0.028097788,1806.416,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0147,0,B,1,False,0.9606879606879607,-61.0,0.06214126,376.99111843077515,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_1,X0149,0,B,1,False,0.9875601926163724,28.0,0.045353252,2412.743157956961,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0150,0,B,1,False,1.0,-19.0,0.13886197,1156.1060965210438,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,X0154,0,B,1,False,1.0,-5.0,0.015622616,345.5751918948772,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0155,0,B,1,False,1.0,17.0,0.08398517,791.6813487046279,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_1,X0160,0,B,1,False,0.9912280701754386,18.5,0.04542621,640.8849013323179,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0186,0,B,1,False,0.9588138385502472,6.0,0.005990982,565.4866776461628,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0236,0,B,1,False,1.0,23.0,0.08051586,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_1,X0237,0,B,1,False,1.0,-43.0,0.07759714,219.9114857512855,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,X0240,0,B,1,False,1.0,-22.0,0.051849525,188.49555921538757,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0240,1,B,1,False,0.994413407821229,-26.0,0.015685558,150.79644737231007,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0241,0,B,1,False,1.0,-8.0,0.06977495,226.1946710584651,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,A115,0,B,2,False,0.9782082324455206,-2.0,0.0028635662,775.9734,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,B063,0,B,2,False,1.0,-8.0,0.012887478,1253.4955,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,B090,0,B,2,False,1.0,9.0,0.041945934,1017.7887,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,C006,0,B,2,True,0.9773584905660377,-3.0,0.03796959,494.2395,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,C009,0,B,2,False,1.0,-2.0,0.06291628,1130.6941,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,G00099,0,B,2,False,0.9994686503719448,13.0,0.028097788,1806.416,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0147,0,B,2,False,0.9606879606879607,-61.0,0.06214126,376.99111843077515,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_1,X0149,0,B,2,False,0.9875601926163724,28.0,0.045353252,2412.743157956961,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0150,0,B,2,False,1.0,-19.0,0.13886197,1156.1060965210438,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,X0154,0,B,2,False,1.0,-5.0,0.015622616,345.5751918948772,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0155,0,B,2,False,1.0,17.0,0.08398517,791.6813487046279,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_1,X0160,0,B,2,False,0.9912280701754386,18.5,0.04542621,640.8849013323179,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0186,0,B,2,False,0.9588138385502472,6.0,0.005990982,565.4866776461628,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0236,0,B,2,False,1.0,23.0,0.08051586,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_1,X0237,0,B,2,False,1.0,-43.0,0.07759714,219.9114857512855,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,X0240,0,B,2,False,1.0,-22.0,0.051849525,188.49555921538757,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0240,1,B,2,False,0.994413407821229,-26.0,0.015685558,150.79644737231007,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0241,0,B,2,False,1.0,-8.0,0.06977495,226.1946710584651,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,A115,0,C,0,True,0.9782082324455206,-2.0,0.0028635662,775.9734,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,B063,0,C,0,False,1.0,-8.0,0.012887478,1253.4955,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,B090,0,C,0,False,1.0,9.0,0.041945934,1017.7887,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,C006,0,C,0,False,0.9773584905660377,-3.0,0.03796959,494.2395,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,C009,0,C,0,False,1.0,-2.0,0.06291628,1130.6941,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,G00099,0,C,0,False,0.9994686503719448,13.0,0.028097788,1806.416,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0147,0,C,0,False,0.9606879606879607,-61.0,0.06214126,376.99111843077515,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_1,X0149,0,C,0,False,0.9875601926163724,28.0,0.045353252,2412.743157956961,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0150,0,C,0,False,1.0,-19.0,0.13886197,1156.1060965210438,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,X0154,0,C,0,False,1.0,-5.0,0.015622616,345.5751918948772,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0155,0,C,0,True,1.0,17.0,0.08398517,791.6813487046279,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_1,X0160,0,C,0,False,0.9912280701754386,18.5,0.04542621,640.8849013323179,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0186,0,C,0,False,0.9588138385502472,6.0,0.005990982,565.4866776461628,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0236,0,C,0,False,1.0,23.0,0.08051586,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_1,X0237,0,C,0,False,1.0,-43.0,0.07759714,219.9114857512855,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,X0240,0,C,0,False,1.0,-22.0,0.051849525,188.49555921538757,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0240,1,C,0,False,0.994413407821229,-26.0,0.015685558,150.79644737231007,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0241,0,C,0,False,1.0,-8.0,0.06977495,226.1946710584651,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,A115,0,C,1,False,0.9782082324455206,-2.0,0.0028635662,775.9734,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,B063,0,C,1,False,1.0,-8.0,0.012887478,1253.4955,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,B090,0,C,1,False,1.0,9.0,0.041945934,1017.7887,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,C006,0,C,1,False,0.9773584905660377,-3.0,0.03796959,494.2395,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,C009,0,C,1,False,1.0,-2.0,0.06291628,1130.6941,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,G00099,0,C,1,False,0.9994686503719448,13.0,0.028097788,1806.416,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0147,0,C,1,False,0.9606879606879607,-61.0,0.06214126,376.99111843077515,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_1,X0149,0,C,1,False,0.9875601926163724,28.0,0.045353252,2412.743157956961,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0150,0,C,1,False,1.0,-19.0,0.13886197,1156.1060965210438,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,X0154,0,C,1,False,1.0,-5.0,0.015622616,345.5751918948772,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0155,0,C,1,False,1.0,17.0,0.08398517,791.6813487046279,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_1,X0160,0,C,1,False,0.9912280701754386,18.5,0.04542621,640.8849013323179,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0186,0,C,1,False,0.9588138385502472,6.0,0.005990982,565.4866776461628,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0236,0,C,1,False,1.0,23.0,0.08051586,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_1,X0237,0,C,1,False,1.0,-43.0,0.07759714,219.9114857512855,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,X0240,0,C,1,False,1.0,-22.0,0.051849525,188.49555921538757,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0240,1,C,1,False,0.994413407821229,-26.0,0.015685558,150.79644737231007,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0241,0,C,1,False,1.0,-8.0,0.06977495,226.1946710584651,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,A115,0,C,2,False,0.9782082324455206,-2.0,0.0028635662,775.9734,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,B063,0,C,2,False,1.0,-8.0,0.012887478,1253.4955,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,B090,0,C,2,True,1.0,9.0,0.041945934,1017.7887,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,C006,0,C,2,True,0.9773584905660377,-3.0,0.03796959,494.2395,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,C009,0,C,2,False,1.0,-2.0,0.06291628,1130.6941,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,G00099,0,C,2,False,0.9994686503719448,13.0,0.028097788,1806.416,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0147,0,C,2,False,0.9606879606879607,-61.0,0.06214126,376.99111843077515,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_1,X0149,0,C,2,False,0.9875601926163724,28.0,0.045353252,2412.743157956961,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_1,X0150,0,C,2,False,1.0,-19.0,0.13886197,1156.1060965210438,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_1,X0154,0,C,2,False,1.0,-5.0,0.015622616,345.5751918948772,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0155,0,C,2,True,1.0,17.0,0.08398517,791.6813487046279,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_1,X0160,0,C,2,False,0.9912280701754386,18.5,0.04542621,640.8849013323179,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0186,0,C,2,True,0.9588138385502472,6.0,0.005990982,565.4866776461628,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_1,X0236,0,C,2,False,1.0,23.0,0.08051586,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_1,X0237,0,C,2,False,1.0,-43.0,0.07759714,219.9114857512855,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_1,X0240,0,C,2,False,1.0,-22.0,0.051849525,188.49555921538757,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0240,1,C,2,False,0.994413407821229,-26.0,0.015685558,150.79644737231007,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_1,X0241,0,C,2,False,1.0,-8.0,0.06977495,226.1946710584651,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,A027,0,A,0,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,A042,0,A,0,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,A099,0,A,0,False,0.9726114649681529,-9.0,0.022104263,1525.7665,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,C002,0,A,0,False,1.0,14.5,0.066372074,172.759,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,S00075,0,A,0,True,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,G00084_shifted,0,A,0,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,X0008,0,A,0,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0009,0,A,0,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,X0011,0,A,0,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0013,0,A,0,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_2,X0015,0,A,0,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,X0018,0,A,0,True,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_2,X0019,0,A,0,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_2,X0047,0,A,0,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0057,0,A,0,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0200,0,A,0,False,0.9929328621908127,23.0,0.03250472,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0201,0,A,0,True,1.0,6.0,0.0016298294,527.7875658030853,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0207,0,A,0,False,1.0,0.0,0.04385646,197.92033717615698,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,A027,0,A,1,True,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,A042,0,A,1,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,A099,0,A,1,False,0.9726114649681529,-9.0,0.022104263,1525.7665,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,C002,0,A,1,False,1.0,14.5,0.066372074,172.759,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,S00075,0,A,1,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,G00084_shifted,0,A,1,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,X0008,0,A,1,False,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0009,0,A,1,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,X0011,0,A,1,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0013,0,A,1,True,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_2,X0015,0,A,1,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,X0018,0,A,1,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_2,X0019,0,A,1,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_2,X0047,0,A,1,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0057,0,A,1,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0200,0,A,1,False,0.9929328621908127,23.0,0.03250472,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0201,0,A,1,False,1.0,6.0,0.0016298294,527.7875658030853,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0207,0,A,1,False,1.0,0.0,0.04385646,197.92033717615698,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,A027,0,A,2,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,A042,0,A,2,True,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,A099,0,A,2,False,0.9726114649681529,-9.0,0.022104263,1525.7665,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,C002,0,A,2,False,1.0,14.5,0.066372074,172.759,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,S00075,0,A,2,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,G00084_shifted,0,A,2,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,X0008,0,A,2,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0009,0,A,2,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,X0011,0,A,2,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0013,0,A,2,True,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_2,X0015,0,A,2,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,X0018,0,A,2,True,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_2,X0019,0,A,2,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_2,X0047,0,A,2,True,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0057,0,A,2,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0200,0,A,2,False,0.9929328621908127,23.0,0.03250472,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0201,0,A,2,False,1.0,6.0,0.0016298294,527.7875658030853,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0207,0,A,2,False,1.0,0.0,0.04385646,197.92033717615698,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,A027,0,B,0,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,A042,0,B,0,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,A099,0,B,0,False,0.9726114649681529,-9.0,0.022104263,1525.7665,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,C002,0,B,0,False,1.0,14.5,0.066372074,172.759,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,S00075,0,B,0,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,G00084_shifted,0,B,0,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,X0008,0,B,0,False,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0009,0,B,0,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,X0011,0,B,0,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0013,0,B,0,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_2,X0015,0,B,0,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,X0018,0,B,0,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_2,X0019,0,B,0,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_2,X0047,0,B,0,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0057,0,B,0,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0200,0,B,0,False,0.9929328621908127,23.0,0.03250472,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0201,0,B,0,False,1.0,6.0,0.0016298294,527.7875658030853,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0207,0,B,0,False,1.0,0.0,0.04385646,197.92033717615698,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,A027,0,B,1,True,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,A042,0,B,1,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,A099,0,B,1,False,0.9726114649681529,-9.0,0.022104263,1525.7665,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,C002,0,B,1,False,1.0,14.5,0.066372074,172.759,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,S00075,0,B,1,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,G00084_shifted,0,B,1,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,X0008,0,B,1,False,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0009,0,B,1,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,X0011,0,B,1,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0013,0,B,1,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_2,X0015,0,B,1,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,X0018,0,B,1,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_2,X0019,0,B,1,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_2,X0047,0,B,1,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0057,0,B,1,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0200,0,B,1,False,0.9929328621908127,23.0,0.03250472,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0201,0,B,1,False,1.0,6.0,0.0016298294,527.7875658030853,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0207,0,B,1,False,1.0,0.0,0.04385646,197.92033717615698,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,A027,0,B,2,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,A042,0,B,2,True,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,A099,0,B,2,False,0.9726114649681529,-9.0,0.022104263,1525.7665,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,C002,0,B,2,False,1.0,14.5,0.066372074,172.759,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,S00075,0,B,2,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,G00084_shifted,0,B,2,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,X0008,0,B,2,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0009,0,B,2,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,X0011,0,B,2,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0013,0,B,2,True,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_2,X0015,0,B,2,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,X0018,0,B,2,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_2,X0019,0,B,2,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_2,X0047,0,B,2,True,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0057,0,B,2,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0200,0,B,2,False,0.9929328621908127,23.0,0.03250472,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0201,0,B,2,False,1.0,6.0,0.0016298294,527.7875658030853,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0207,0,B,2,False,1.0,0.0,0.04385646,197.92033717615698,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,A027,0,C,0,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,A042,0,C,0,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,A099,0,C,0,False,0.9726114649681529,-9.0,0.022104263,1525.7665,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,C002,0,C,0,False,1.0,14.5,0.066372074,172.759,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,S00075,0,C,0,True,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,G00084_shifted,0,C,0,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,X0008,0,C,0,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0009,0,C,0,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,X0011,0,C,0,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0013,0,C,0,False,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_2,X0015,0,C,0,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,X0018,0,C,0,True,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_2,X0019,0,C,0,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_2,X0047,0,C,0,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0057,0,C,0,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0200,0,C,0,False,0.9929328621908127,23.0,0.03250472,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0201,0,C,0,True,1.0,6.0,0.0016298294,527.7875658030853,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0207,0,C,0,False,1.0,0.0,0.04385646,197.92033717615698,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,A027,0,C,1,True,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,A042,0,C,1,False,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,A099,0,C,1,False,0.9726114649681529,-9.0,0.022104263,1525.7665,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,C002,0,C,1,False,1.0,14.5,0.066372074,172.759,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,S00075,0,C,1,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,G00084_shifted,0,C,1,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,X0008,0,C,1,False,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0009,0,C,1,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,X0011,0,C,1,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0013,0,C,1,True,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_2,X0015,0,C,1,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,X0018,0,C,1,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_2,X0019,0,C,1,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_2,X0047,0,C,1,False,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0057,0,C,1,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0200,0,C,1,False,0.9929328621908127,23.0,0.03250472,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0201,0,C,1,False,1.0,6.0,0.0016298294,527.7875658030853,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0207,0,C,1,False,1.0,0.0,0.04385646,197.92033717615698,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,A027,0,C,2,False,0.9577464788732394,-7.0,0.011536439,1526.814,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,A042,0,C,2,True,1.0,-19.0,0.034179527,657.1713,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,A099,0,C,2,False,0.9726114649681529,-9.0,0.022104263,1525.7665,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,C002,0,C,2,False,1.0,14.5,0.066372074,172.759,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,S00075,0,C,2,False,1.0,13.5,0.03966395,1177.3556,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,G00084_shifted,0,C,2,False,0.9853719265483971,1.0,0.025387287,3116.4599123610747,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_2,X0008,0,C,2,True,1.0,5.0,0.015646776,603.1857894892403,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0009,0,C,2,False,1.0,-16.0,0.052559536,197.92033717615698,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_2,X0011,0,C,2,False,1.0,8.0,0.033693474,301.59289474462014,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0013,0,C,2,True,0.9793103448275862,19.5,0.072228275,678.5840131753953,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_2,X0015,0,C,2,False,1.0,14.0,0.1009779,367.5663404700058,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_2,X0018,0,C,2,False,0.9581339712918661,23.0,0.07981666,1611.6370312915637,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_2,X0019,0,C,2,False,0.9900662251655629,0.0,0.05686474,565.4866776461627,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_2,X0047,0,C,2,True,1.0,2.5,0.03214423,857.6547944300136,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0057,0,C,2,False,1.0,7.0,0.033540886,376.99111843077515,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0200,0,C,2,False,0.9929328621908127,23.0,0.03250472,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_2,X0201,0,C,2,False,1.0,6.0,0.0016298294,527.7875658030853,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_2,X0207,0,C,2,False,1.0,0.0,0.04385646,197.92033717615698,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_3,A062,0,A,0,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_3,A074,0,A,0,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,A134,0,A,0,False,1.0,3.5,0.04610014,656.5853,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_3,B044,0,A,0,True,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,B046,0,A,0,True,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_3,X0065,0,A,0,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_3,X0066,0,A,0,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0068,0,A,0,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0069,0,A,0,True,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0071,0,A,0,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0072,0,A,0,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0073,0,A,0,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0074,0,A,0,True,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,X0076,0,A,0,True,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0085,0,A,0,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0295,0,A,0,False,0.9928825622775801,11.0,0.042839367,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_3,A062,0,A,1,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_3,A074,0,A,1,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,A134,0,A,1,False,1.0,3.5,0.04610014,656.5853,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_3,B044,0,A,1,True,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,B046,0,A,1,False,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_3,X0065,0,A,1,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_3,X0066,0,A,1,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0068,0,A,1,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0069,0,A,1,True,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0071,0,A,1,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0072,0,A,1,True,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0073,0,A,1,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0074,0,A,1,True,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,X0076,0,A,1,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0085,0,A,1,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0295,0,A,1,False,0.9928825622775801,11.0,0.042839367,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_3,A062,0,A,2,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_3,A074,0,A,2,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,A134,0,A,2,False,1.0,3.5,0.04610014,656.5853,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_3,B044,0,A,2,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,B046,0,A,2,False,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_3,X0065,0,A,2,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_3,X0066,0,A,2,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0068,0,A,2,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0069,0,A,2,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0071,0,A,2,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0072,0,A,2,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0073,0,A,2,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0074,0,A,2,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,X0076,0,A,2,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0085,0,A,2,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0295,0,A,2,False,0.9928825622775801,11.0,0.042839367,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_3,A062,0,B,0,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_3,A074,0,B,0,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,A134,0,B,0,True,1.0,3.5,0.04610014,656.5853,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_3,B044,0,B,0,True,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,B046,0,B,0,False,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_3,X0065,0,B,0,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_3,X0066,0,B,0,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0068,0,B,0,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0069,0,B,0,True,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0071,0,B,0,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0072,0,B,0,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0073,0,B,0,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0074,0,B,0,True,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,X0076,0,B,0,True,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0085,0,B,0,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0295,0,B,0,False,0.9928825622775801,11.0,0.042839367,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_3,A062,0,B,1,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_3,A074,0,B,1,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,A134,0,B,1,False,1.0,3.5,0.04610014,656.5853,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_3,B044,0,B,1,True,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,B046,0,B,1,False,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_3,X0065,0,B,1,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_3,X0066,0,B,1,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0068,0,B,1,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0069,0,B,1,True,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0071,0,B,1,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0072,0,B,1,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0073,0,B,1,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0074,0,B,1,True,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,X0076,0,B,1,True,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0085,0,B,1,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0295,0,B,1,False,0.9928825622775801,11.0,0.042839367,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_3,A062,0,B,2,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_3,A074,0,B,2,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,A134,0,B,2,False,1.0,3.5,0.04610014,656.5853,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_3,B044,0,B,2,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,B046,0,B,2,False,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_3,X0065,0,B,2,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_3,X0066,0,B,2,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0068,0,B,2,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0069,0,B,2,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0071,0,B,2,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0072,0,B,2,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0073,0,B,2,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0074,0,B,2,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,X0076,0,B,2,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0085,0,B,2,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0295,0,B,2,False,0.9928825622775801,11.0,0.042839367,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_3,A062,0,C,0,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_3,A074,0,C,0,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,A134,0,C,0,False,1.0,3.5,0.04610014,656.5853,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_3,B044,0,C,0,True,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,B046,0,C,0,False,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_3,X0065,0,C,0,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_3,X0066,0,C,0,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0068,0,C,0,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0069,0,C,0,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0071,0,C,0,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0072,0,C,0,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0073,0,C,0,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0074,0,C,0,True,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,X0076,0,C,0,True,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0085,0,C,0,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0295,0,C,0,False,0.9928825622775801,11.0,0.042839367,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_3,A062,0,C,1,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_3,A074,0,C,1,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,A134,0,C,1,False,1.0,3.5,0.04610014,656.5853,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_3,B044,0,C,1,True,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,B046,0,C,1,False,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_3,X0065,0,C,1,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_3,X0066,0,C,1,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0068,0,C,1,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0069,0,C,1,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0071,0,C,1,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0072,0,C,1,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0073,0,C,1,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0074,0,C,1,True,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,X0076,0,C,1,True,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0085,0,C,1,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0295,0,C,1,False,0.9928825622775801,11.0,0.042839367,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_3,A062,0,C,2,False,1.0,-16.0,0.052648228,1267.0242,>70%,Dark CH4,Large
+Grouped CV from scratch,fold_3,A074,0,C,2,False,1.0,-25.0,0.06226905,427.2566,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,A134,0,C,2,False,1.0,3.5,0.04610014,656.5853,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_3,B044,0,C,2,False,0.9594470046082949,-3.0,0.0022389095,1034.9533,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,B046,0,C,2,False,0.9913473423980222,1.0,0.0050177574,774.8979,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_3,X0065,0,C,2,False,1.0,20.0,0.0910972,197.92033717615698,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_3,X0066,0,C,2,False,1.0,-16.5,0.109917164,367.5663404700058,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0068,0,C,2,False,0.9740458015267176,-15.0,0.12349129,622.0353454107791,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0069,0,C,2,False,0.9788445890968267,62.0,0.09056902,1174.9556524425825,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0071,0,C,2,False,1.0,-38.0,0.12016169,150.79644737231007,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0072,0,C,2,False,0.9709655638082377,25.5,0.10320568,1413.7166941154069,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0073,0,C,2,False,1.0,-56.0,0.27300215,301.59289474462014,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_3,X0074,0,C,2,False,1.0,21.0,0.044216316,1121.5485773315563,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_3,X0076,0,C,2,False,0.9968553459119497,31.5,0.05154864,1206.3715789784806,>70%,Bright CH4,Large
+Grouped CV from scratch,fold_3,X0085,0,C,2,False,0.9722222222222222,-9.0,0.05664444,703.7167544041137,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_3,X0295,0,C,2,False,0.9928825622775801,11.0,0.042839367,251.32741228718345,>70%,Low RGB contrast,Small
+Grouped CV from scratch,fold_4,A016,0,A,0,False,1.0,1.0,0.026151657,915.9669,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A019,0,A,0,False,0.9741863075196409,0.5,0.0024518967,839.458,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A020,0,A,0,False,0.9818501170960188,-17.0,0.039094925,1639.9114,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A144,0,A,0,False,0.9846035411855273,5.0,0.04271682,1238.9192,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A165,0,A,0,True,1.0,-16.0,0.03070704,603.1858,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,B006,0,A,0,False,1.0,16.0,0.039979298,423.1715,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C027,0,A,0,False,1.0,-8.0,0.03776741,791.6813,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C037,0,A,0,False,0.9776632302405498,-17.0,0.111693226,543.7043,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,S00009,0,A,0,False,1.0,0.0,0.011413574,1305.9315,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,S00065,0,A,0,True,1.0,-15.0,0.048477013,609.3414,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,S00089,0,A,0,False,1.0,-5.0,0.029993376,1007.6876,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0109,0,A,0,False,1.0,-1.0,0.020698389,653.451271946677,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,X0113,0,A,0,False,0.9973136333109469,9.0,0.018525282,1413.7166941154069,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0308,0,A,0,False,0.9455587392550143,11.0,0.089707695,314.1592653589793,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0309,0,A,0,False,1.0,21.0,0.09887854,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0311,0,A,0,False,0.9949066213921901,25.0,0.082705975,552.9203070318035,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_4,X0312,0,A,0,False,0.9822064056939501,-13.0,0.09696356,251.32741228718345,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_4,X0314,0,A,0,False,1.0,12.0,0.0538853,276.46015351590177,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0354,0,A,0,False,1.0,-17.0,0.09691715,367.5663404700058,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,X0357,0,A,0,False,1.0,13.0,0.07328876,263.89378290154264,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,A016,0,A,1,False,1.0,1.0,0.026151657,915.9669,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A019,0,A,1,False,0.9741863075196409,0.5,0.0024518967,839.458,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A020,0,A,1,False,0.9818501170960188,-17.0,0.039094925,1639.9114,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A144,0,A,1,False,0.9846035411855273,5.0,0.04271682,1238.9192,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A165,0,A,1,False,1.0,-16.0,0.03070704,603.1858,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,B006,0,A,1,False,1.0,16.0,0.039979298,423.1715,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C027,0,A,1,False,1.0,-8.0,0.03776741,791.6813,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C037,0,A,1,False,0.9776632302405498,-17.0,0.111693226,543.7043,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,S00009,0,A,1,False,1.0,0.0,0.011413574,1305.9315,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,S00065,0,A,1,False,1.0,-15.0,0.048477013,609.3414,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,S00089,0,A,1,True,1.0,-5.0,0.029993376,1007.6876,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0109,0,A,1,False,1.0,-1.0,0.020698389,653.451271946677,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,X0113,0,A,1,False,0.9973136333109469,9.0,0.018525282,1413.7166941154069,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0308,0,A,1,False,0.9455587392550143,11.0,0.089707695,314.1592653589793,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0309,0,A,1,False,1.0,21.0,0.09887854,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0311,0,A,1,False,0.9949066213921901,25.0,0.082705975,552.9203070318035,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_4,X0312,0,A,1,False,0.9822064056939501,-13.0,0.09696356,251.32741228718345,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_4,X0314,0,A,1,False,1.0,12.0,0.0538853,276.46015351590177,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0354,0,A,1,True,1.0,-17.0,0.09691715,367.5663404700058,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,X0357,0,A,1,True,1.0,13.0,0.07328876,263.89378290154264,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,A016,0,A,2,False,1.0,1.0,0.026151657,915.9669,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A019,0,A,2,False,0.9741863075196409,0.5,0.0024518967,839.458,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A020,0,A,2,False,0.9818501170960188,-17.0,0.039094925,1639.9114,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A144,0,A,2,False,0.9846035411855273,5.0,0.04271682,1238.9192,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A165,0,A,2,False,1.0,-16.0,0.03070704,603.1858,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,B006,0,A,2,False,1.0,16.0,0.039979298,423.1715,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C027,0,A,2,False,1.0,-8.0,0.03776741,791.6813,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C037,0,A,2,False,0.9776632302405498,-17.0,0.111693226,543.7043,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,S00009,0,A,2,False,1.0,0.0,0.011413574,1305.9315,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,S00065,0,A,2,True,1.0,-15.0,0.048477013,609.3414,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,S00089,0,A,2,True,1.0,-5.0,0.029993376,1007.6876,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0109,0,A,2,False,1.0,-1.0,0.020698389,653.451271946677,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,X0113,0,A,2,False,0.9973136333109469,9.0,0.018525282,1413.7166941154069,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0308,0,A,2,False,0.9455587392550143,11.0,0.089707695,314.1592653589793,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0309,0,A,2,False,1.0,21.0,0.09887854,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0311,0,A,2,False,0.9949066213921901,25.0,0.082705975,552.9203070318035,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_4,X0312,0,A,2,False,0.9822064056939501,-13.0,0.09696356,251.32741228718345,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_4,X0314,0,A,2,False,1.0,12.0,0.0538853,276.46015351590177,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0354,0,A,2,False,1.0,-17.0,0.09691715,367.5663404700058,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,X0357,0,A,2,False,1.0,13.0,0.07328876,263.89378290154264,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,A016,0,B,0,False,1.0,1.0,0.026151657,915.9669,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A019,0,B,0,False,0.9741863075196409,0.5,0.0024518967,839.458,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A020,0,B,0,False,0.9818501170960188,-17.0,0.039094925,1639.9114,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A144,0,B,0,False,0.9846035411855273,5.0,0.04271682,1238.9192,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A165,0,B,0,True,1.0,-16.0,0.03070704,603.1858,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,B006,0,B,0,False,1.0,16.0,0.039979298,423.1715,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C027,0,B,0,False,1.0,-8.0,0.03776741,791.6813,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C037,0,B,0,False,0.9776632302405498,-17.0,0.111693226,543.7043,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,S00009,0,B,0,False,1.0,0.0,0.011413574,1305.9315,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,S00065,0,B,0,True,1.0,-15.0,0.048477013,609.3414,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,S00089,0,B,0,False,1.0,-5.0,0.029993376,1007.6876,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0109,0,B,0,False,1.0,-1.0,0.020698389,653.451271946677,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,X0113,0,B,0,False,0.9973136333109469,9.0,0.018525282,1413.7166941154069,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0308,0,B,0,False,0.9455587392550143,11.0,0.089707695,314.1592653589793,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0309,0,B,0,False,1.0,21.0,0.09887854,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0311,0,B,0,False,0.9949066213921901,25.0,0.082705975,552.9203070318035,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_4,X0312,0,B,0,False,0.9822064056939501,-13.0,0.09696356,251.32741228718345,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_4,X0314,0,B,0,False,1.0,12.0,0.0538853,276.46015351590177,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0354,0,B,0,False,1.0,-17.0,0.09691715,367.5663404700058,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,X0357,0,B,0,False,1.0,13.0,0.07328876,263.89378290154264,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,A016,0,B,1,False,1.0,1.0,0.026151657,915.9669,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A019,0,B,1,False,0.9741863075196409,0.5,0.0024518967,839.458,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A020,0,B,1,False,0.9818501170960188,-17.0,0.039094925,1639.9114,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A144,0,B,1,False,0.9846035411855273,5.0,0.04271682,1238.9192,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A165,0,B,1,False,1.0,-16.0,0.03070704,603.1858,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,B006,0,B,1,False,1.0,16.0,0.039979298,423.1715,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C027,0,B,1,False,1.0,-8.0,0.03776741,791.6813,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C037,0,B,1,False,0.9776632302405498,-17.0,0.111693226,543.7043,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,S00009,0,B,1,False,1.0,0.0,0.011413574,1305.9315,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,S00065,0,B,1,False,1.0,-15.0,0.048477013,609.3414,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,S00089,0,B,1,True,1.0,-5.0,0.029993376,1007.6876,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0109,0,B,1,False,1.0,-1.0,0.020698389,653.451271946677,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,X0113,0,B,1,False,0.9973136333109469,9.0,0.018525282,1413.7166941154069,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0308,0,B,1,False,0.9455587392550143,11.0,0.089707695,314.1592653589793,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0309,0,B,1,False,1.0,21.0,0.09887854,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0311,0,B,1,False,0.9949066213921901,25.0,0.082705975,552.9203070318035,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_4,X0312,0,B,1,False,0.9822064056939501,-13.0,0.09696356,251.32741228718345,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_4,X0314,0,B,1,False,1.0,12.0,0.0538853,276.46015351590177,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0354,0,B,1,False,1.0,-17.0,0.09691715,367.5663404700058,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,X0357,0,B,1,True,1.0,13.0,0.07328876,263.89378290154264,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,A016,0,B,2,False,1.0,1.0,0.026151657,915.9669,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A019,0,B,2,False,0.9741863075196409,0.5,0.0024518967,839.458,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A020,0,B,2,False,0.9818501170960188,-17.0,0.039094925,1639.9114,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A144,0,B,2,False,0.9846035411855273,5.0,0.04271682,1238.9192,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A165,0,B,2,False,1.0,-16.0,0.03070704,603.1858,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,B006,0,B,2,False,1.0,16.0,0.039979298,423.1715,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C027,0,B,2,False,1.0,-8.0,0.03776741,791.6813,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C037,0,B,2,False,0.9776632302405498,-17.0,0.111693226,543.7043,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,S00009,0,B,2,False,1.0,0.0,0.011413574,1305.9315,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,S00065,0,B,2,False,1.0,-15.0,0.048477013,609.3414,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,S00089,0,B,2,True,1.0,-5.0,0.029993376,1007.6876,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0109,0,B,2,False,1.0,-1.0,0.020698389,653.451271946677,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,X0113,0,B,2,False,0.9973136333109469,9.0,0.018525282,1413.7166941154069,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0308,0,B,2,False,0.9455587392550143,11.0,0.089707695,314.1592653589793,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0309,0,B,2,False,1.0,21.0,0.09887854,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0311,0,B,2,False,0.9949066213921901,25.0,0.082705975,552.9203070318035,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_4,X0312,0,B,2,False,0.9822064056939501,-13.0,0.09696356,251.32741228718345,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_4,X0314,0,B,2,False,1.0,12.0,0.0538853,276.46015351590177,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0354,0,B,2,False,1.0,-17.0,0.09691715,367.5663404700058,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,X0357,0,B,2,False,1.0,13.0,0.07328876,263.89378290154264,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,A016,0,C,0,False,1.0,1.0,0.026151657,915.9669,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A019,0,C,0,False,0.9741863075196409,0.5,0.0024518967,839.458,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A020,0,C,0,False,0.9818501170960188,-17.0,0.039094925,1639.9114,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A144,0,C,0,False,0.9846035411855273,5.0,0.04271682,1238.9192,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A165,0,C,0,True,1.0,-16.0,0.03070704,603.1858,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,B006,0,C,0,False,1.0,16.0,0.039979298,423.1715,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C027,0,C,0,False,1.0,-8.0,0.03776741,791.6813,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C037,0,C,0,False,0.9776632302405498,-17.0,0.111693226,543.7043,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,S00009,0,C,0,False,1.0,0.0,0.011413574,1305.9315,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,S00065,0,C,0,True,1.0,-15.0,0.048477013,609.3414,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,S00089,0,C,0,False,1.0,-5.0,0.029993376,1007.6876,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0109,0,C,0,False,1.0,-1.0,0.020698389,653.451271946677,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,X0113,0,C,0,False,0.9973136333109469,9.0,0.018525282,1413.7166941154069,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0308,0,C,0,False,0.9455587392550143,11.0,0.089707695,314.1592653589793,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0309,0,C,0,False,1.0,21.0,0.09887854,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0311,0,C,0,False,0.9949066213921901,25.0,0.082705975,552.9203070318035,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_4,X0312,0,C,0,False,0.9822064056939501,-13.0,0.09696356,251.32741228718345,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_4,X0314,0,C,0,False,1.0,12.0,0.0538853,276.46015351590177,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0354,0,C,0,False,1.0,-17.0,0.09691715,367.5663404700058,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,X0357,0,C,0,False,1.0,13.0,0.07328876,263.89378290154264,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,A016,0,C,1,False,1.0,1.0,0.026151657,915.9669,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A019,0,C,1,False,0.9741863075196409,0.5,0.0024518967,839.458,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A020,0,C,1,False,0.9818501170960188,-17.0,0.039094925,1639.9114,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A144,0,C,1,False,0.9846035411855273,5.0,0.04271682,1238.9192,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A165,0,C,1,False,1.0,-16.0,0.03070704,603.1858,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,B006,0,C,1,False,1.0,16.0,0.039979298,423.1715,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C027,0,C,1,False,1.0,-8.0,0.03776741,791.6813,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C037,0,C,1,False,0.9776632302405498,-17.0,0.111693226,543.7043,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,S00009,0,C,1,False,1.0,0.0,0.011413574,1305.9315,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,S00065,0,C,1,False,1.0,-15.0,0.048477013,609.3414,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,S00089,0,C,1,True,1.0,-5.0,0.029993376,1007.6876,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0109,0,C,1,False,1.0,-1.0,0.020698389,653.451271946677,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,X0113,0,C,1,False,0.9973136333109469,9.0,0.018525282,1413.7166941154069,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0308,0,C,1,False,0.9455587392550143,11.0,0.089707695,314.1592653589793,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0309,0,C,1,False,1.0,21.0,0.09887854,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0311,0,C,1,False,0.9949066213921901,25.0,0.082705975,552.9203070318035,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_4,X0312,0,C,1,False,0.9822064056939501,-13.0,0.09696356,251.32741228718345,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_4,X0314,0,C,1,False,1.0,12.0,0.0538853,276.46015351590177,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0354,0,C,1,False,1.0,-17.0,0.09691715,367.5663404700058,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,X0357,0,C,1,False,1.0,13.0,0.07328876,263.89378290154264,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,A016,0,C,2,False,1.0,1.0,0.026151657,915.9669,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A019,0,C,2,False,0.9741863075196409,0.5,0.0024518967,839.458,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A020,0,C,2,False,0.9818501170960188,-17.0,0.039094925,1639.9114,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A144,0,C,2,False,0.9846035411855273,5.0,0.04271682,1238.9192,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,A165,0,C,2,False,1.0,-16.0,0.03070704,603.1858,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,B006,0,C,2,False,1.0,16.0,0.039979298,423.1715,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C027,0,C,2,False,1.0,-8.0,0.03776741,791.6813,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,C037,0,C,2,False,0.9776632302405498,-17.0,0.111693226,543.7043,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,S00009,0,C,2,False,1.0,0.0,0.011413574,1305.9315,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,S00065,0,C,2,False,1.0,-15.0,0.048477013,609.3414,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,S00089,0,C,2,True,1.0,-5.0,0.029993376,1007.6876,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0109,0,C,2,False,1.0,-1.0,0.020698389,653.451271946677,>70%,Low RGB contrast,Medium
+Grouped CV from scratch,fold_4,X0113,0,C,2,False,0.9973136333109469,9.0,0.018525282,1413.7166941154069,>70%,Low RGB contrast,Large
+Grouped CV from scratch,fold_4,X0308,0,C,2,False,0.9455587392550143,11.0,0.089707695,314.1592653589793,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0309,0,C,2,False,1.0,21.0,0.09887854,226.1946710584651,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0311,0,C,2,False,0.9949066213921901,25.0,0.082705975,552.9203070318035,>70%,Bright CH4,Medium
+Grouped CV from scratch,fold_4,X0312,0,C,2,False,0.9822064056939501,-13.0,0.09696356,251.32741228718345,>70%,Dark CH4,Small
+Grouped CV from scratch,fold_4,X0314,0,C,2,False,1.0,12.0,0.0538853,276.46015351590177,>70%,Bright CH4,Small
+Grouped CV from scratch,fold_4,X0354,0,C,2,False,1.0,-17.0,0.09691715,367.5663404700058,>70%,Dark CH4,Medium
+Grouped CV from scratch,fold_4,X0357,0,C,2,False,1.0,13.0,0.07328876,263.89378290154264,>70%,Bright CH4,Small

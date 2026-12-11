@@ -1,0 +1,56 @@
+{
+  "exp4_flybys": {
+    "train": [
+      22,
+      27,
+      28,
+      29,
+      30,
+      32,
+      35,
+      36
+    ],
+    "validation": [
+      25,
+      31
+    ],
+    "test": [
+      33,
+      34
+    ]
+  },
+  "fixed_test_flybys": [
+    33,
+    34
+  ],
+  "checkpoints": [
+    {
+      "file": "exp4_plain_unet_seed0.pt",
+      "sha256": "8cf30ce77f9e83aca96dc55597fa0d61be04bd9dcb2eae78e73cbff710430b3f"
+    },
+    {
+      "file": "exp4_plain_unet_seed1.pt",
+      "sha256": "c41480c003af64b6b943626a413083e23e816a6e459e5dab9928daeb534d6489"
+    },
+    {
+      "file": "exp4_plain_unet_seed2.pt",
+      "sha256": "478fcab0fba99d5f568e7d340ca0bc4c87fd55dadcda1d576ecbcd9cc74a9619"
+    }
+  ],
+  "exp4_training_overlap_with_cv_test": {
+    "fold_1": [
+      27,
+      29
+    ],
+    "fold_2": [
+      28
+    ],
+    "fold_3": [
+      30
+    ],
+    "fold_4": [
+      32,
+      36
+    ]
+  }
+}

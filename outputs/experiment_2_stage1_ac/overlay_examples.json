@@ -1,0 +1,62 @@
+[
+  {
+    "track": "Fixed warm start",
+    "fold": "fixed",
+    "id": "S00075",
+    "variant": "B",
+    "net": 0,
+    "fp_delta": -2,
+    "missed": 1,
+    "rank": 2
+  },
+  {
+    "track": "Fixed warm start",
+    "fold": "fixed",
+    "id": "X0009",
+    "variant": "B",
+    "net": -1,
+    "fp_delta": 0,
+    "missed": 1,
+    "rank": -2
+  },
+  {
+    "track": "Fixed warm start",
+    "fold": "fixed",
+    "id": "X0085",
+    "variant": "B",
+    "net": -1,
+    "fp_delta": 0,
+    "missed": 1,
+    "rank": -2
+  },
+  {
+    "track": "Grouped CV from scratch",
+    "fold": "fold_1",
+    "id": "X0150",
+    "variant": "C",
+    "net": 0,
+    "fp_delta": -3,
+    "missed": 1,
+    "rank": 3
+  },
+  {
+    "track": "Grouped CV from scratch",
+    "fold": "fold_3",
+    "id": "X0069",
+    "variant": "C",
+    "net": -1,
+    "fp_delta": 1,
+    "missed": 1,
+    "rank": -3
+  },
+  {
+    "track": "Grouped CV from scratch",
+    "fold": "fold_1",
+    "id": "X0240",
+    "variant": "C",
+    "net": 0,
+    "fp_delta": 1,
+    "missed": 2,
+    "rank": -1
+  }
+]

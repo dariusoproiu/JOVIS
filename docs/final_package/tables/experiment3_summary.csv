@@ -1,0 +1,8 @@
+method,training_windows,test_mae_rdr,seed_spread_rdr,seeds
+Global mean,487,80.1,,
+RGB linear formula,487,39.5,,
+RGB linear formula (matched angle subset),416,38.8,,
+RGB linear formula + viewing angle,416,34.8,,
+Plain RGB U-Net,487,36.7,1.2,3
+RGB + viewing-angle U-Net,416,36.6,1.2,3
+RGB + viewing-angle formula with residual U-Net,416,34.6,0.4,3

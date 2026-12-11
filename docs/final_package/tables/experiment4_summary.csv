@@ -1,0 +1,7 @@
+method,seed,test_mae_rdr,seed_spread_rdr
+Spatial baseline,,18.74,
+RGB-guided baseline,,17.40,
+Plain U-Net,0,17.10,
+Plain U-Net,1,17.00,
+Plain U-Net,2,16.96,
+Plain U-Net (three-seed mean),,17.02,0.06

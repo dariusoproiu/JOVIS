@@ -1,0 +1,569 @@
+{
+  "A007": {
+    "angle_deg": 39.73957199071002,
+    "longitude_west": 54.59273518605372,
+    "planetocentric_latitude": 64.54633526503578,
+    "source": "scene_audit_dense/windows/JNCR_2020365_31M00013_V01__JNCR_2020365_31C00014_V01_2528_576.npz",
+    "methane_label": "JNCR_2020365_31M00013_V01.LBL"
+  },
+  "A016": {
+    "angle_deg": 59.17769825974468,
+    "longitude_west": 86.70881806241087,
+    "planetocentric_latitude": 53.71738198114366,
+    "source": "scene_audit_dense/windows/JNCR_2020365_31M00016_V01__JNCR_2020365_31C00017_V01_2432_544.npz",
+    "methane_label": "JNCR_2020365_31M00016_V01.LBL"
+  },
+  "A019": {
+    "angle_deg": 49.72600074575971,
+    "longitude_west": 90.54014769789651,
+    "planetocentric_latitude": 57.46919621918643,
+    "source": "scene_audit_dense/windows/JNCR_2020365_31M00016_V01__JNCR_2020365_31C00017_V01_2304_352.npz",
+    "methane_label": "JNCR_2020365_31M00016_V01.LBL"
+  },
+  "A020": {
+    "angle_deg": 32.96331429577543,
+    "longitude_west": 82.87748842692523,
+    "planetocentric_latitude": 61.84631283023633,
+    "source": "scene_audit/windows/JNCR_2020365_31M00016_V01__JNCR_2020365_31C00017_V01_2560_128.npz",
+    "methane_label": "JNCR_2020365_31M00016_V01.LBL"
+  },
+  "A025": {
+    "angle_deg": 35.42329167601938,
+    "longitude_west": 242.59055327459393,
+    "planetocentric_latitude": 66.1538929205254,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00020_V01__JNCR_2021105_33C00019_V01_6528_448.npz",
+    "methane_label": "JNCR_2021105_33M00020_V01.LBL"
+  },
+  "A027": {
+    "angle_deg": 33.53528184387243,
+    "longitude_west": 262.80555409434095,
+    "planetocentric_latitude": 66.1538929205254,
+    "source": "scene_audit_shifted/windows/JNCR_2021105_33M00020_V01__JNCR_2021105_33C00019_V01_6080_448.npz",
+    "methane_label": "JNCR_2021105_33M00020_V01.LBL"
+  },
+  "A042": {
+    "angle_deg": 56.213880940868926,
+    "longitude_west": 265.46192536377055,
+    "planetocentric_latitude": 53.27902480242948,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00023_V01__JNCR_2021105_33C00024_V01_2016_1056.npz",
+    "methane_label": "JNCR_2021105_33M00023_V01.LBL"
+  },
+  "A062": {
+    "angle_deg": 40.560489867996715,
+    "longitude_west": 247.5856374809695,
+    "planetocentric_latitude": 62.334242303028006,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00049_V01__JNCR_2021159_34C00050_V01_8128_512.npz",
+    "methane_label": "JNCR_2021159_34M00049_V01.LBL"
+  },
+  "A074": {
+    "angle_deg": 55.35816037749744,
+    "longitude_west": 260.3663272937469,
+    "planetocentric_latitude": 52.95634784153095,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00052_V01__JNCR_2021159_34C00053_V01_1984_1248.npz",
+    "methane_label": "JNCR_2021159_34M00052_V01.LBL"
+  },
+  "A082": {
+    "angle_deg": 48.42786822918944,
+    "longitude_west": 299.7951480797435,
+    "planetocentric_latitude": 55.76010561585501,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00016_V01__JNCR_2020154_27C00015_V01_2592_576.npz",
+    "methane_label": "JNCR_2020154_27M00016_V01.LBL"
+  },
+  "A099": {
+    "angle_deg": 47.14792594794853,
+    "longitude_west": 198.67145937797372,
+    "planetocentric_latitude": 58.7193897030134,
+    "source": "scene_audit_dense/windows/JNCR_2020207_28M00015_V01__JNCR_2020207_28C00014_V01_7136_800.npz",
+    "methane_label": "JNCR_2020207_28M00015_V01.LBL"
+  },
+  "A115": {
+    "angle_deg": 30.527155020468122,
+    "longitude_west": 107.10760508795879,
+    "planetocentric_latitude": 65.19209946916568,
+    "source": "scene_audit_dense/windows/JNCR_2020260_29M00018_V01__JNCR_2020260_29C00019_V01_1568_544.npz",
+    "methane_label": "JNCR_2020260_29M00018_V01.LBL"
+  },
+  "A134": {
+    "angle_deg": 54.88417078263952,
+    "longitude_west": 184.91800025014538,
+    "planetocentric_latitude": 50.07068826023224,
+    "source": "scene_audit/windows/JNCR_2020313_30M00018_V01__JNCR_2020313_30C00019_V01_16768_384.npz",
+    "methane_label": "JNCR_2020313_30M00018_V01.LBL"
+  },
+  "A144": {
+    "angle_deg": 32.392015566386846,
+    "longitude_west": 334.705741549105,
+    "planetocentric_latitude": 65.54888799872941,
+    "source": "scene_audit_dense/windows/JNCR_2021052_32M00027_V01__JNCR_2021052_32C00026_V01_2272_352.npz",
+    "methane_label": "JNCR_2021052_32M00027_V01.LBL"
+  },
+  "A165": {
+    "angle_deg": 27.638169153415006,
+    "longitude_west": 52.705635476107155,
+    "planetocentric_latitude": 68.94718646992996,
+    "source": "scene_audit_dense/windows/JNCR_2021245_36M00028_V01__JNCR_2021245_36C00027_V01_1952_352.npz",
+    "methane_label": "JNCR_2021245_36M00028_V01.LBL"
+  },
+  "B006": {
+    "angle_deg": 44.26556766686856,
+    "longitude_west": 53.04400510985377,
+    "planetocentric_latitude": 62.902497041015714,
+    "source": "scene_audit/windows/JNCR_2020365_31M00013_V01__JNCR_2020365_31C00014_V01_2560_640.npz",
+    "methane_label": "JNCR_2020365_31M00013_V01.LBL"
+  },
+  "B044": {
+    "angle_deg": 39.6851807844327,
+    "longitude_west": 240.73153852776107,
+    "planetocentric_latitude": 63.021831325329586,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00049_V01__JNCR_2021159_34C00050_V01_8320_480.npz",
+    "methane_label": "JNCR_2021159_34M00049_V01.LBL"
+  },
+  "B046": {
+    "angle_deg": 53.53825382536623,
+    "longitude_west": 240.73153852776107,
+    "planetocentric_latitude": 58.20870816921848,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00049_V01__JNCR_2021159_34C00050_V01_8320_704.npz",
+    "methane_label": "JNCR_2021159_34M00049_V01.LBL"
+  },
+  "B063": {
+    "angle_deg": 45.05055786160892,
+    "longitude_west": 290.6580795934439,
+    "planetocentric_latitude": 57.93610973744934,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00016_V01__JNCR_2020154_27C00015_V01_2848_480.npz",
+    "methane_label": "JNCR_2020154_27M00016_V01.LBL"
+  },
+  "B090": {
+    "angle_deg": 48.176407630424386,
+    "longitude_west": 127.11769978329102,
+    "planetocentric_latitude": 61.23956596591959,
+    "source": "scene_audit_dense/windows/JNCR_2020260_29M00018_V01__JNCR_2020260_29C00019_V01_1120_704.npz",
+    "methane_label": "JNCR_2020260_29M00018_V01.LBL"
+  },
+  "C002": {
+    "angle_deg": 56.496782264363425,
+    "longitude_west": 227.71069126978523,
+    "planetocentric_latitude": 50.50982425905529,
+    "source": "scene_audit_dense/windows/JNCR_2020207_28M00018_V01__JNCR_2020207_28C00017_V01_11360_608.npz",
+    "methane_label": "JNCR_2020207_28M00018_V01.LBL"
+  },
+  "C006": {
+    "angle_deg": 49.20318667139059,
+    "longitude_west": 315.0334156333274,
+    "planetocentric_latitude": 52.419473186242875,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00018_V01__JNCR_2020154_27C00019_V01_2528_256.npz",
+    "methane_label": "JNCR_2020154_27M00018_V01.LBL"
+  },
+  "C009": {
+    "angle_deg": 41.56776182960195,
+    "longitude_west": 302.07941520131845,
+    "planetocentric_latitude": 57.93610973744934,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00016_V01__JNCR_2020154_27C00015_V01_2528_480.npz",
+    "methane_label": "JNCR_2020154_27M00016_V01.LBL"
+  },
+  "C027": {
+    "angle_deg": 33.65537395790757,
+    "longitude_west": 57.102650038720014,
+    "planetocentric_latitude": 67.40431236710636,
+    "source": "scene_audit_dense/windows/JNCR_2021245_36M00028_V01__JNCR_2021245_36C00027_V01_1856_416.npz",
+    "methane_label": "JNCR_2021245_36M00028_V01.LBL"
+  },
+  "C037": {
+    "angle_deg": 36.104249016657725,
+    "longitude_west": 33.65190570478478,
+    "planetocentric_latitude": 68.17574941851815,
+    "source": "scene_audit_dense/windows/JNCR_2021245_36M00028_V01__JNCR_2021245_36C00027_V01_2368_384.npz",
+    "methane_label": "JNCR_2021245_36M00028_V01.LBL"
+  },
+  "S00009": {
+    "angle_deg": 43.6930388634757,
+    "longitude_west": 36.583248746526685,
+    "planetocentric_latitude": 65.09000121287094,
+    "source": "scene_audit/windows/JNCR_2021245_36M00028_V01__JNCR_2021245_36C00027_V01_2304_512.npz",
+    "methane_label": "JNCR_2021245_36M00028_V01.LBL"
+  },
+  "S00014": {
+    "angle_deg": 54.584843794792924,
+    "longitude_west": 88.62448288015369,
+    "planetocentric_latitude": 55.59328910016505,
+    "source": "scene_audit_shifted/windows/JNCR_2020365_31M00016_V01__JNCR_2020365_31C00017_V01_2368_448.npz",
+    "methane_label": "JNCR_2020365_31M00016_V01.LBL"
+  },
+  "S00018": {
+    "angle_deg": 35.26452032498511,
+    "longitude_west": 263.5541007486426,
+    "planetocentric_latitude": 57.52674885392559,
+    "source": "scene_audit_shifted/windows/JNCR_2021159_34M00052_V01__JNCR_2021159_34C00053_V01_1856_960.npz",
+    "methane_label": "JNCR_2021159_34M00052_V01.LBL"
+  },
+  "S00026": {
+    "angle_deg": 36.70871122164626,
+    "longitude_west": 313.50075080919294,
+    "planetocentric_latitude": 60.83744856624179,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00016_V01__JNCR_2020154_27C00015_V01_2208_352.npz",
+    "methane_label": "JNCR_2020154_27M00016_V01.LBL"
+  },
+  "S00027": {
+    "angle_deg": 38.40295978926263,
+    "longitude_west": 311.9496829854574,
+    "planetocentric_latitude": 55.242467366585785,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00018_V01__JNCR_2020154_27C00019_V01_2656_96.npz",
+    "methane_label": "JNCR_2020154_27M00018_V01.LBL"
+  },
+  "S00051": {
+    "angle_deg": 47.26592650551854,
+    "longitude_west": 176.09729360410074,
+    "planetocentric_latitude": 55.598665160098754,
+    "source": "scene_audit_dense/windows/JNCR_2020313_30M00016_V01__JNCR_2020313_30C00015_V01_64_512.npz",
+    "methane_label": "JNCR_2020313_30M00016_V01.LBL"
+  },
+  "S00065": {
+    "angle_deg": 45.1310147757762,
+    "longitude_west": 341.59181864159143,
+    "planetocentric_latitude": 60.82641651814554,
+    "source": "scene_audit_dense/windows/JNCR_2021052_32M00027_V01__JNCR_2021052_32C00026_V01_2112_544.npz",
+    "methane_label": "JNCR_2021052_32M00027_V01.LBL"
+  },
+  "S00070": {
+    "angle_deg": 35.72584153783865,
+    "longitude_west": 354.33639406738394,
+    "planetocentric_latitude": 58.639532546820384,
+    "source": "scene_audit_dense/windows/JNCR_2021052_32M00030_V01__JNCR_2021052_32C00031_V01_2400_416.npz",
+    "methane_label": "JNCR_2021052_32M00030_V01.LBL"
+  },
+  "S00073": {
+    "angle_deg": 25.07609738371399,
+    "longitude_west": 261.361625464359,
+    "planetocentric_latitude": 68.54950730014458,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00020_V01__JNCR_2021105_33C00019_V01_6112_352.npz",
+    "methane_label": "JNCR_2021105_33M00020_V01.LBL"
+  },
+  "S00075": {
+    "angle_deg": 35.07225859563155,
+    "longitude_west": 267.13733998428677,
+    "planetocentric_latitude": 66.1538929205254,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00020_V01__JNCR_2021105_33C00019_V01_5984_448.npz",
+    "methane_label": "JNCR_2021105_33M00020_V01.LBL"
+  },
+  "S00089": {
+    "angle_deg": 40.691002190954265,
+    "longitude_west": 52.705635476107155,
+    "planetocentric_latitude": 65.09000121287094,
+    "source": "scene_audit_dense/windows/JNCR_2021245_36M00028_V01__JNCR_2021245_36C00027_V01_1952_512.npz",
+    "methane_label": "JNCR_2021245_36M00028_V01.LBL"
+  },
+  "G00099": {
+    "angle_deg": 49.09379619939029,
+    "longitude_west": 131.79755943932602,
+    "planetocentric_latitude": 54.68320959376647,
+    "source": "scene_audit_dense/windows/JNCR_2020260_29M00021_V01__JNCR_2020260_29C00022_V01_1664_544.npz",
+    "methane_label": "JNCR_2020260_29M00021_V01.LBL"
+  },
+  "G00084_shifted": {
+    "angle_deg": 42.560003710061665,
+    "longitude_west": 258.4737682043952,
+    "planetocentric_latitude": 62.95974041436647,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00020_V01__JNCR_2021105_33C00019_V01_6176_576.npz",
+    "methane_label": "JNCR_2021105_33M00020_V01.LBL"
+  },
+  "X0008": {
+    "angle_deg": 35.6956456832742,
+    "longitude_west": 265.46192536377055,
+    "planetocentric_latitude": 59.65801008489722,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00023_V01__JNCR_2021105_33C00024_V01_2016_704.npz",
+    "methane_label": "JNCR_2021105_33M00023_V01.LBL"
+  },
+  "X0009": {
+    "angle_deg": 50.56846487321778,
+    "longitude_west": 260.0159876709546,
+    "planetocentric_latitude": 56.75847132013916,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00023_V01__JNCR_2021105_33C00024_V01_2208_864.npz",
+    "methane_label": "JNCR_2021105_33M00023_V01.LBL"
+  },
+  "X0011": {
+    "angle_deg": 38.08335040141778,
+    "longitude_west": 249.8101964245036,
+    "planetocentric_latitude": 64.55681666744593,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00020_V01__JNCR_2021105_33C00019_V01_6368_512.npz",
+    "methane_label": "JNCR_2021105_33M00020_V01.LBL"
+  },
+  "X0013": {
+    "angle_deg": 54.06055426714474,
+    "longitude_west": 263.6466127994986,
+    "planetocentric_latitude": 54.43884030833271,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00023_V01__JNCR_2021105_33C00024_V01_2080_992.npz",
+    "methane_label": "JNCR_2021105_33M00023_V01.LBL"
+  },
+  "X0015": {
+    "angle_deg": 26.94388004674516,
+    "longitude_west": 255.5859109444313,
+    "planetocentric_latitude": 67.75096917360484,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00020_V01__JNCR_2021105_33C00019_V01_6240_384.npz",
+    "methane_label": "JNCR_2021105_33M00020_V01.LBL"
+  },
+  "X0018": {
+    "angle_deg": 37.91920158160502,
+    "longitude_west": 263.6466127994986,
+    "planetocentric_latitude": 59.65801008489722,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00023_V01__JNCR_2021105_33C00024_V01_2080_704.npz",
+    "methane_label": "JNCR_2021105_33M00023_V01.LBL"
+  },
+  "X0019": {
+    "angle_deg": 55.653238801004136,
+    "longitude_west": 263.6466127994986,
+    "planetocentric_latitude": 53.858932555381095,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00023_V01__JNCR_2021105_33C00024_V01_2080_1024.npz",
+    "methane_label": "JNCR_2021105_33M00023_V01.LBL"
+  },
+  "X0047": {
+    "angle_deg": 32.994708962906984,
+    "longitude_west": 242.59055327459393,
+    "planetocentric_latitude": 66.95243104706512,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00020_V01__JNCR_2021105_33C00019_V01_6528_416.npz",
+    "methane_label": "JNCR_2021105_33M00020_V01.LBL"
+  },
+  "X0057": {
+    "angle_deg": 56.81370077533285,
+    "longitude_west": 261.8313002352266,
+    "planetocentric_latitude": 53.858932555381095,
+    "source": "scene_audit_dense/windows/JNCR_2021105_33M00023_V01__JNCR_2021105_33C00024_V01_2144_1024.npz",
+    "methane_label": "JNCR_2021105_33M00023_V01.LBL"
+  },
+  "X0065": {
+    "angle_deg": 38.38037118727237,
+    "longitude_west": 251.01268695757375,
+    "planetocentric_latitude": 63.021831325329586,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00049_V01__JNCR_2021159_34C00050_V01_8032_480.npz",
+    "methane_label": "JNCR_2021159_34M00049_V01.LBL"
+  },
+  "X0066": {
+    "angle_deg": 53.4425156988235,
+    "longitude_west": 257.17855383885114,
+    "planetocentric_latitude": 54.479814845662496,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00052_V01__JNCR_2021159_34C00053_V01_2112_1152.npz",
+    "methane_label": "JNCR_2021159_34M00052_V01.LBL"
+  },
+  "X0068": {
+    "angle_deg": 30.445331170341152,
+    "longitude_west": 256.7244360852474,
+    "planetocentric_latitude": 65.77218741453595,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00049_V01__JNCR_2021159_34C00050_V01_7872_352.npz",
+    "methane_label": "JNCR_2021159_34M00049_V01.LBL"
+  },
+  "X0069": {
+    "angle_deg": 36.69430800724712,
+    "longitude_west": 243.01623817883052,
+    "planetocentric_latitude": 63.70942034763118,
+    "source": "scene_audit_shifted/windows/JNCR_2021159_34M00049_V01__JNCR_2021159_34C00050_V01_8256_448.npz",
+    "methane_label": "JNCR_2021159_34M00049_V01.LBL"
+  },
+  "X0071": {
+    "angle_deg": 44.676028587843376,
+    "longitude_west": 265.9449308398144,
+    "planetocentric_latitude": 54.987637180373014,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00052_V01__JNCR_2021159_34C00053_V01_1760_1120.npz",
+    "methane_label": "JNCR_2021159_34M00052_V01.LBL"
+  },
+  "X0072": {
+    "angle_deg": 28.531513551251898,
+    "longitude_west": 251.01268695757375,
+    "planetocentric_latitude": 65.77218741453595,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00049_V01__JNCR_2021159_34C00050_V01_8032_352.npz",
+    "methane_label": "JNCR_2021159_34M00049_V01.LBL"
+  },
+  "X0073": {
+    "angle_deg": 48.276212240848615,
+    "longitude_west": 270.726591022158,
+    "planetocentric_latitude": 53.971992510951985,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00052_V01__JNCR_2021159_34C00053_V01_1568_1184.npz",
+    "methane_label": "JNCR_2021159_34M00052_V01.LBL"
+  },
+  "X0074": {
+    "angle_deg": 53.476642789787874,
+    "longitude_west": 258.772440566299,
+    "planetocentric_latitude": 53.971992510951985,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00052_V01__JNCR_2021159_34C00053_V01_2048_1184.npz",
+    "methane_label": "JNCR_2021159_34M00052_V01.LBL"
+  },
+  "X0076": {
+    "angle_deg": 38.26058247933423,
+    "longitude_west": 261.16327065747083,
+    "planetocentric_latitude": 57.52674885392559,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00052_V01__JNCR_2021159_34C00053_V01_1952_960.npz",
+    "methane_label": "JNCR_2021159_34M00052_V01.LBL"
+  },
+  "X0085": {
+    "angle_deg": 49.79706774136595,
+    "longitude_west": 256.3816104751272,
+    "planetocentric_latitude": 56.00328184979405,
+    "source": "scene_audit_dense/windows/JNCR_2021159_34M00052_V01__JNCR_2021159_34C00053_V01_2144_1056.npz",
+    "methane_label": "JNCR_2021159_34M00052_V01.LBL"
+  },
+  "X0109": {
+    "angle_deg": 53.17732202878599,
+    "longitude_west": 77.13049397369677,
+    "planetocentric_latitude": 56.21859147317217,
+    "source": "scene_audit_dense/windows/JNCR_2020365_31M00016_V01__JNCR_2020365_31C00017_V01_2752_416.npz",
+    "methane_label": "JNCR_2020365_31M00016_V01.LBL"
+  },
+  "X0113": {
+    "angle_deg": 51.94236621346048,
+    "longitude_west": 71.38349952046832,
+    "planetocentric_latitude": 57.46919621918643,
+    "source": "scene_audit_dense/windows/JNCR_2020365_31M00016_V01__JNCR_2020365_31C00017_V01_2944_352.npz",
+    "methane_label": "JNCR_2020365_31M00016_V01.LBL"
+  },
+  "X0147": {
+    "angle_deg": 46.68901725078351,
+    "longitude_west": 307.3240840136524,
+    "planetocentric_latitude": 53.54867085838004,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00018_V01__JNCR_2020154_27C00019_V01_2848_192.npz",
+    "methane_label": "JNCR_2020154_27M00018_V01.LBL"
+  },
+  "X0149": {
+    "angle_deg": 41.588113768459905,
+    "longitude_west": 300.937281640531,
+    "planetocentric_latitude": 57.93610973744934,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00016_V01__JNCR_2020154_27C00015_V01_2560_480.npz",
+    "methane_label": "JNCR_2020154_27M00016_V01.LBL"
+  },
+  "X0150": {
+    "angle_deg": 30.578805185828315,
+    "longitude_west": 295.22661383659374,
+    "planetocentric_latitude": 61.56278327343989,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00016_V01__JNCR_2020154_27C00015_V01_2720_320.npz",
+    "methane_label": "JNCR_2020154_27M00016_V01.LBL"
+  },
+  "X0154": {
+    "angle_deg": 56.52535588353369,
+    "longitude_west": 324.08415228940487,
+    "planetocentric_latitude": 47.080241187283654,
+    "source": "scene_audit_shifted/windows/JNCR_2020154_27M00020_V01__JNCR_2020154_27C00021_V01_2368_448.npz",
+    "methane_label": "JNCR_2020154_27M00020_V01.LBL"
+  },
+  "X0155": {
+    "angle_deg": 31.37708624375808,
+    "longitude_west": 303.2215487621059,
+    "planetocentric_latitude": 60.83744856624179,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00016_V01__JNCR_2020154_27C00015_V01_2496_352.npz",
+    "methane_label": "JNCR_2020154_27M00016_V01.LBL"
+  },
+  "X0160": {
+    "angle_deg": 41.102711131634265,
+    "longitude_west": 306.5531508516849,
+    "planetocentric_latitude": 55.242467366585785,
+    "source": "scene_audit_dense/windows/JNCR_2020154_27M00018_V01__JNCR_2020154_27C00019_V01_2880_96.npz",
+    "methane_label": "JNCR_2020154_27M00018_V01.LBL"
+  },
+  "X0186": {
+    "angle_deg": 42.20306986876353,
+    "longitude_west": 321.49568573470515,
+    "planetocentric_latitude": 61.56278327343989,
+    "source": "scene_audit_shifted/windows/JNCR_2020154_27M00016_V01__JNCR_2020154_27C00015_V01_1984_320.npz",
+    "methane_label": "JNCR_2020154_27M00016_V01.LBL"
+  },
+  "X0200": {
+    "angle_deg": 52.82058216189199,
+    "longitude_west": 227.71069126978523,
+    "planetocentric_latitude": 51.715129535930586,
+    "source": "scene_audit_dense/windows/JNCR_2020207_28M00018_V01__JNCR_2020207_28C00017_V01_11360_544.npz",
+    "methane_label": "JNCR_2020207_28M00018_V01.LBL"
+  },
+  "X0201": {
+    "angle_deg": 43.78067567389125,
+    "longitude_west": 225.0862288523227,
+    "planetocentric_latitude": 54.12574008968115,
+    "source": "scene_audit_dense/windows/JNCR_2020207_28M00018_V01__JNCR_2020207_28C00017_V01_11456_416.npz",
+    "methane_label": "JNCR_2020207_28M00018_V01.LBL"
+  },
+  "X0207": {
+    "angle_deg": 36.7900857584655,
+    "longitude_west": 226.83587046396437,
+    "planetocentric_latitude": 55.933698004994085,
+    "source": "scene_audit_dense/windows/JNCR_2020207_28M00018_V01__JNCR_2020207_28C00017_V01_11392_320.npz",
+    "methane_label": "JNCR_2020207_28M00018_V01.LBL"
+  },
+  "X0236": {
+    "angle_deg": 42.77706182561664,
+    "longitude_west": 130.9047732619216,
+    "planetocentric_latitude": 56.49091900182486,
+    "source": "scene_audit_dense/windows/JNCR_2020260_29M00021_V01__JNCR_2020260_29C00022_V01_1696_448.npz",
+    "methane_label": "JNCR_2020260_29M00021_V01.LBL"
+  },
+  "X0237": {
+    "angle_deg": 48.646310763068655,
+    "longitude_west": 137.15427650375275,
+    "planetocentric_latitude": 55.285779396452604,
+    "source": "scene_audit_dense/windows/JNCR_2020260_29M00021_V01__JNCR_2020260_29C00022_V01_1472_512.npz",
+    "methane_label": "JNCR_2020260_29M00021_V01.LBL"
+  },
+  "X0240": {
+    "angle_deg": 44.40106718430512,
+    "longitude_west": 139.83263503596612,
+    "planetocentric_latitude": 57.09348880451098,
+    "source": "scene_audit_dense/windows/JNCR_2020260_29M00021_V01__JNCR_2020260_29C00022_V01_1376_416.npz",
+    "methane_label": "JNCR_2020260_29M00021_V01.LBL"
+  },
+  "X0241": {
+    "angle_deg": 52.80688122100567,
+    "longitude_west": 130.9047732619216,
+    "planetocentric_latitude": 53.47806998839422,
+    "source": "scene_audit_dense/windows/JNCR_2020260_29M00021_V01__JNCR_2020260_29C00022_V01_1696_608.npz",
+    "methane_label": "JNCR_2020260_29M00021_V01.LBL"
+  },
+  "X0295": {
+    "angle_deg": 51.18076734843193,
+    "longitude_west": 169.25856375539786,
+    "planetocentric_latitude": 54.964610532471106,
+    "source": "scene_audit_dense/windows/JNCR_2020313_30M00016_V01__JNCR_2020313_30C00015_V01_288_544.npz",
+    "methane_label": "JNCR_2020313_30M00016_V01.LBL"
+  },
+  "X0308": {
+    "angle_deg": 52.71132423175119,
+    "longitude_west": 3.398919770580441,
+    "planetocentric_latitude": 52.42981068867333,
+    "source": "scene_audit/windows/JNCR_2021052_32M00030_V01__JNCR_2021052_32C00031_V01_2048_768.npz",
+    "methane_label": "JNCR_2021052_32M00030_V01.LBL"
+  },
+  "X0309": {
+    "angle_deg": 45.00439252946173,
+    "longitude_west": 5.870517689634034,
+    "planetocentric_latitude": 54.68789136436316,
+    "source": "scene_audit_dense/windows/JNCR_2021052_32M00030_V01__JNCR_2021052_32C00031_V01_1952_640.npz",
+    "methane_label": "JNCR_2021052_32M00030_V01.LBL"
+  },
+  "X0311": {
+    "angle_deg": 24.40530786438324,
+    "longitude_west": 344.34624947858595,
+    "planetocentric_latitude": 67.12304515892404,
+    "source": "scene_audit_dense/windows/JNCR_2021052_32M00027_V01__JNCR_2021052_32C00026_V01_2048_288.npz",
+    "methane_label": "JNCR_2021052_32M00027_V01.LBL"
+  },
+  "X0312": {
+    "angle_deg": 31.290801369159635,
+    "longitude_west": 337.4601723860996,
+    "planetocentric_latitude": 65.54888799872941,
+    "source": "scene_audit_dense/windows/JNCR_2021052_32M00027_V01__JNCR_2021052_32C00026_V01_2208_352.npz",
+    "methane_label": "JNCR_2021052_32M00027_V01.LBL"
+  },
+  "X0314": {
+    "angle_deg": 54.63967226526623,
+    "longitude_west": 1.7511878245447128,
+    "planetocentric_latitude": 51.865290519750864,
+    "source": "scene_audit_dense/windows/JNCR_2021052_32M00030_V01__JNCR_2021052_32C00031_V01_2112_800.npz",
+    "methane_label": "JNCR_2021052_32M00030_V01.LBL"
+  },
+  "X0354": {
+    "angle_deg": 39.92682550927816,
+    "longitude_west": 40.98026330913954,
+    "planetocentric_latitude": 65.86143826428275,
+    "source": "scene_audit_dense/windows/JNCR_2021245_36M00028_V01__JNCR_2021245_36C00027_V01_2208_480.npz",
+    "methane_label": "JNCR_2021245_36M00028_V01.LBL"
+  },
+  "X0357": {
+    "angle_deg": 38.3544317799214,
+    "longitude_west": 33.65190570478478,
+    "planetocentric_latitude": 67.40431236710636,
+    "source": "scene_audit_dense/windows/JNCR_2021245_36M00028_V01__JNCR_2021245_36C00027_V01_2368_416.npz",
+    "methane_label": "JNCR_2021245_36M00028_V01.LBL"
+  }
+}

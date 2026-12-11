@@ -1,0 +1,9 @@
+fold,seed,id,arm3_delta,refiner_delta,refiner_iou_sum_delta,combined_delta,arm3_matched_iou_delta,arm3_fp_delta,category
+fold_2,2,X0009,1,0,-0.023719748824019504,1,0,0,Methane recovery
+fold_2,3,X0201,0,0,0.047934986161053406,0,0.06171770003664234,0,Methane localization
+fold_2,2,C002,0,0,0.045347112175587734,0,0.029954032594960656,0,Methane localization
+fold_1,1,X0236,0,1,0.6357706309902766,1,0,0,Ellipse refinement
+fold_2,1,X0200,-1,1,0.6077692589028989,0,0,1,Ellipse refinement
+fold_1,2,X0147,0,1,0.575038857208472,1,0,0,Ellipse refinement
+fold_1,0,X0154,0,-1,-0.5174494811099132,-1,0.00017091606697450246,0,Failure case
+fold_1,1,X0241,0,-1,-0.530910905116686,-1,0.0,0,Failure case

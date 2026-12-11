@@ -1,0 +1,60 @@
+{
+  "total": 72,
+  "contrast_available": 72,
+  "annulus_min_valid_pixels": 20,
+  "rgb_predictors": [
+    "red",
+    "green",
+    "blue",
+    "redness",
+    "visible_brightness_contrast"
+  ],
+  "leave_one_flyby_out_r2": 0.7404957590554115,
+  "spearman_rho": 0.8553603743898346,
+  "spearman_within_flyby_permutation_p": 0.0004997501249375312,
+  "permutations": 2000,
+  "gmm_bic": {
+    "1": 524.3556375158829,
+    "2": 537.3021673470967,
+    "3": 559.3946114123846,
+    "4": 573.851272819794
+  },
+  "selected_gmm_components": 1,
+  "silhouette": null,
+  "silhouette_by_components": {
+    "1": null,
+    "2": 0.2962231473971231,
+    "3": 0.2687484562226272,
+    "4": 0.2838332858851401
+  },
+  "pairs": [
+    {
+      "distance": 1.143451805037548,
+      "first": "X0160:0",
+      "second": "S00065:0",
+      "first_contrast": 1.2903225806451613,
+      "second_contrast": -1.1578947368421053
+    },
+    {
+      "distance": 1.1930304899681126,
+      "first": "B063:0",
+      "second": "S00075:0",
+      "first_contrast": -0.95,
+      "second_contrast": 0.8888888888888888
+    },
+    {
+      "distance": 1.2475137368277323,
+      "first": "A165:0",
+      "second": "X0311:0",
+      "first_contrast": -0.7777777777777778,
+      "second_contrast": 1.5
+    },
+    {
+      "distance": 1.847137923266199,
+      "first": "A042:0",
+      "second": "X0295:0",
+      "first_contrast": -0.8970588235294118,
+      "second_contrast": 0.9473684210526315
+    }
+  ]
+}

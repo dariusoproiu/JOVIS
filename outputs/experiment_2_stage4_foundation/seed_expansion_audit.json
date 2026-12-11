@@ -1,0 +1,41 @@
+{
+  "decisions": [
+    {
+      "architecture": "dofa",
+      "initial_best_arm": "RGB",
+      "initial_mean": 0.4816795630960103,
+      "reference_arm": "early",
+      "reference_five_seed_mean": 0.7955316322458612,
+      "paired_delta": -0.29999945939904243,
+      "ci_low": -0.3689051510972162,
+      "ci_high": -0.21322714744274937,
+      "eligible_for_expansion": false,
+      "final_seeds": 3
+    },
+    {
+      "architecture": "dino",
+      "initial_best_arm": "gated",
+      "initial_mean": 0.7159623923855484,
+      "reference_arm": "early",
+      "reference_five_seed_mean": 0.7955316322458612,
+      "paired_delta": -0.0657166301095043,
+      "ci_low": -0.15462234111489243,
+      "ci_high": 0.00679756394518569,
+      "eligible_for_expansion": false,
+      "final_seeds": 3
+    },
+    {
+      "architecture": "dformerv2_small",
+      "initial_best_arm": "RGB",
+      "initial_mean": 0.5243223123532662,
+      "reference_arm": "early",
+      "reference_five_seed_mean": 0.7955316322458612,
+      "paired_delta": -0.25735671014178657,
+      "ci_low": -0.36472889227390604,
+      "ci_high": -0.1628717420207411,
+      "eligible_for_expansion": false,
+      "final_seeds": 3
+    }
+  ],
+  "skipped_tracks": []
+}
